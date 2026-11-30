@@ -1,0 +1,3 @@
+# Archivos del configset de Solr: UTF-8 sin BOM y finales de línea LF, siempre,
+# sin importar el sistema operativo donde se haga el checkout (Windows/PowerShell o Linux/macOS).
+solr/** text=auto eol=lf

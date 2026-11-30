@@ -24,6 +24,15 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
+# Resolver antes de cambiar de directorio: la ruta de --cargar es relativa al directorio
+# desde el que se invocó el script, no a solr/.
+if [[ -n "$CARGA" ]]; then
+  case "$CARGA" in
+    /*) ;;
+    *) CARGA="$(pwd)/$CARGA" ;;
+  esac
+fi
+
 cd "$SOLR_DIR"
 
 echo "==> Deteniendo y eliminando contenedor + volumen de Solr..."

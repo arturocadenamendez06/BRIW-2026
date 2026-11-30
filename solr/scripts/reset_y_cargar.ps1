@@ -2,16 +2,36 @@
 # Uso:
 #   .\reset_y_cargar.ps1
 #   .\reset_y_cargar.ps1 -Cargar ruta\al\archivo.json
+#   .\reset_y_cargar.ps1 --cargar ruta\al\archivo.json   (alias estilo bash, para consistencia con .sh)
 param(
-    [string]$Cargar = ""
+    [Parameter(ValueFromRemainingArguments = $true)]
+    [string[]]$Resto
 )
 
 $ErrorActionPreference = "Stop"
+
+# Sin -Cargar declarado como parámetro nombrado: así "-Cargar" y "--cargar" caen ambos aquí
+# como texto plano, y el comando se puede copiar igual en bash y PowerShell.
+$Cargar = ""
+if ($Resto) {
+    for ($i = 0; $i -lt $Resto.Length; $i++) {
+        if (($Resto[$i] -eq "-Cargar" -or $Resto[$i] -eq "--cargar") -and ($i + 1) -lt $Resto.Length) {
+            $Cargar = $Resto[$i + 1]
+            break
+        }
+    }
+}
 
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $SolrDir = Split-Path -Parent $ScriptDir
 $Core = "proyecto"
 $BaseUrl = "http://localhost:8983/solr"
+
+# Resolver antes de cambiar de directorio: la ruta de -Cargar es relativa al directorio
+# desde el que se invocó el script, no a solr/.
+if ($Cargar -ne "" -and -not [System.IO.Path]::IsPathRooted($Cargar)) {
+    $Cargar = [System.IO.Path]::GetFullPath((Join-Path -Path (Get-Location) -ChildPath $Cargar))
+}
 
 Push-Location $SolrDir
 try {

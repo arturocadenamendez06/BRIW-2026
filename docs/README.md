@@ -18,6 +18,14 @@ Levanta Solr 10 desde cero con el configset versionado en `solr/conf/` y deja el
 (código de salida 0 = esquema correcto) y, para R2/R9:
 `python solr/scripts/verificar_analisis.py`.
 
+**Nota sobre espacio en disco**: el `autoSoftCommit` del core (`solr/conf/solrconfig.xml`)
+está en 5 s y el suggester (R5) ya no usa `EdgeNGramFilterFactory` como analizador — ver
+`docs/INTEGRACION_REPORTE.md` (T4) para el detalle de un bug real que se encontró y corrigió
+(un intervalo de 1 s + un n-grama en el analizador del suggester hacían que la construcción
+del diccionario de autocompletado entrara en un bucle que escribía decenas de GB en `/tmp`
+dentro del contenedor y agotaba el disco). `solr/docker-compose.yml` también limita los logs
+del contenedor (`max-size: 10m`, `max-file: 3`) como defensa adicional.
+
 Para levantarlo con un corpus de prueba ya cargado:
 
 ```bash

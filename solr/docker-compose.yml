@@ -10,7 +10,8 @@ services:
 
     tmpfs:
       - /tmp:size=256m,mode=1777
-
+  # Límite duro de logs: evita que un bug de logging (p. ej. el WARN en bucle de
+    # SdkObservableInstrument de Solr 10.0.0 al reabrir el searcher) llene el disco.
     logging:
       driver: json-file
       options:

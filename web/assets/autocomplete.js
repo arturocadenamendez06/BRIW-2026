@@ -9,6 +9,13 @@
 
   const DEBOUNCE_MS = 250;
   const MIN_CHARS = 2;
+  /* Las sugerencias vienen del título completo de la página crawleada.
+     Se limpia solo al enviar la búsqueda. */
+  const WIKI_SUFFIX_RE = /\s*-\s*Wikipedia,\s*la enciclopedia libre\s*$/i;
+
+  function limpiarSugerencia(text) {
+    return String(text).replace(WIKI_SUFFIX_RE, '').trim();
+  }
 
   function escapeHtml(str) {
     return String(str)
@@ -86,7 +93,7 @@
     }
 
     function selectSuggestion(value) {
-      input.value = value;
+      input.value = limpiarSugerencia(value);
       closeList();
       input.dispatchEvent(new Event('change', { bubbles: true }));
 

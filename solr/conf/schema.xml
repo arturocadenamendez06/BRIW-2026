@@ -61,15 +61,19 @@
   </fieldType>
 
   <!--
-    text_sugerencia: autocompletado por prefijo (lo consume P4 vía el campo "sugerencia").
-    Edge n-gram SOLO en index; en query no se trocea el texto escrito por el usuario.
+    text_sugerencia: analizador para el SuggestComponent (campo "sugerencia", lo consume P4).
+    SIN EdgeNGramFilter: el prefijo lo resuelve el propio Lookup del suggester
+    (FuzzyLookupFactory) sobre el autómata construido a partir del token stream. Usar un
+    filtro de n-gramas aquí (como se hizo antes) hace que esa conversión a autómata
+    explote combinatoriamente al construir el diccionario sobre un vocabulario real
+    (un solo build llegó a escribir >8 GB en /tmp y nunca terminaba) porque el n-grama
+    genera múltiples tokens solapados en cada posición del stream.
   -->
   <fieldType name="text_sugerencia" class="solr.TextField" positionIncrementGap="100">
     <analyzer type="index">
       <tokenizer class="solr.StandardTokenizerFactory"/>
       <filter class="solr.LowerCaseFilterFactory"/>
       <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
-      <filter class="solr.EdgeNGramFilterFactory" minGramSize="2" maxGramSize="20"/>
     </analyzer>
     <analyzer type="query">
       <tokenizer class="solr.StandardTokenizerFactory"/>

@@ -24,8 +24,14 @@
       <maxTime>${solr.autoCommit.maxTime:15000}</maxTime>
       <openSearcher>false</openSearcher>
     </autoCommit>
+    <!-- maxTime más alto que antes (era 1000 ms): con buildOnCommit=true en el
+         suggester, un softCommit por segundo durante una carga masiva dispara una
+         reconstrucción del diccionario por segundo; si la reconstrucción tarda más que
+         el intervalo, se solapan y los temporales de OfflineSorter (/tmp/suggester_input_*)
+         se acumulan sin limpiarse, agotando disco. 5000 ms sigue siendo "casi en tiempo
+         real" para la demo y evita el solapamiento. -->
     <autoSoftCommit>
-      <maxTime>${solr.autoSoftCommit.maxTime:1000}</maxTime>
+      <maxTime>${solr.autoSoftCommit.maxTime:5000}</maxTime>
     </autoSoftCommit>
   </updateHandler>
 

@@ -1,5 +1,10 @@
 # Fragmentos de configuración (P1 / P3 / P4)
 
+**Estado (integración final):** los 3 fragmentos (`spell.xml`, `highlight.xml`, `suggest.xml`)
+están **fusionados** en `solr/conf/solrconfig.xml`, dentro de sus bloques `FRAGMENTO P1/P3/P4`.
+Verificado en vivo tras `reset_y_cargar`: `/spell`, `/buscar?hl=true` y `/suggest` responden
+correctamente. Estos archivos se conservan como referencia histórica de cada parte.
+
 `solr/solrconfig.xml` y `solr/schema.xml` (en `solr/conf/`) son propiedad de la Parte 2.
 Nadie más los edita directamente. Si tu parte necesita agregar un componente de Solr
 (spellcheck, highlight, suggest), sigue este procedimiento.

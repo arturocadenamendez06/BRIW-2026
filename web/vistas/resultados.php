@@ -66,9 +66,6 @@ $q = $resultado['query'] ?? '';
             <?php endif; ?>
             <span class="badge-score" title="Puntuación BM25 + Boost">
               score: <?= number_format((float)$doc['score'], 4) ?>
-              <?php if ($doc['pagerank'] !== null): ?>
-                · PR: <?= number_format((float)$doc['pagerank'], 3) ?>
-              <?php endif; ?>
             </span>
           </div>
 

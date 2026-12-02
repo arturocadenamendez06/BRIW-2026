@@ -113,7 +113,9 @@
   <field name="pagerank" type="pfloat" indexed="true" stored="true" docValues="true" multiValued="false"/>
   <field name="fecha" type="pdate" indexed="true" stored="true" docValues="true" multiValued="false"/>
 
-  <field name="sugerencia" type="text_sugerencia" indexed="true" stored="false" multiValued="true"/>
+  <!-- stored=true: requerido por SuggestComponent/DocumentDictionaryFactory (lee el valor
+       almacenado del documento para construir el diccionario de sugerencias, R5). -->
+  <field name="sugerencia" type="text_sugerencia" indexed="true" stored="true" multiValued="true"/>
   <field name="texto_spell" type="text_spell" indexed="true" stored="false" multiValued="true"/>
   <field name="_texto_" type="text_es" indexed="true" stored="false" multiValued="true"/>
 

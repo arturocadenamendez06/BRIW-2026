@@ -25,7 +25,6 @@ final class Ortografia
             CURLOPT_CONNECTTIMEOUT => 3]);
         $body = curl_exec($ch);
         $http = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
         if (!is_string($body) || $http !== 200) return null;
         $json = json_decode($body, true);
         if (!is_array($json)) return null;

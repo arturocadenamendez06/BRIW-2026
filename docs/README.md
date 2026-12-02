@@ -38,31 +38,88 @@ crawler.
 
 ## 2. Crawler + indexación (P1)
 
-*Pendiente de que P1 entregue el crawler/indexador.* Una vez entregado, el comando para
-indexar el corpus real sobre el core `proyecto` debe documentarse aquí (normalmente un
-script Python que haga `POST` a `http://localhost:8983/solr/proyecto/update?commit=true`).
+El corpus real se genera con `crawler/crawler.py` (BFS respetuoso de `robots.txt`, con
+delay, límite de tamaño por página y filtrado de extensiones no-HTML) y se carga junto con
+el resto de documentos al reiniciar el core:
+
+```bash
+# Volver a correr el crawler (opcional; el JSON ya versionado es suficiente para demo)
+python crawler/crawler.py --seeds crawler/seeds.txt --output crawler/documentos_web.json \
+  --max-pages 280 --max-depth 3 --delay 1.0 --max-per-seed 47
+```
+
+`crawler/seeds.txt` usa el formato `URL<TAB>categoria`: la categoría de cada semilla se
+propaga a todas las páginas descubiertas a partir de ella (BFS), para que la faceta
+`categoria` (R7) tenga valores útiles sobre el corpus real. Una línea sin tabulador cae en
+el comportamiento retrocompatible (categoría derivada del primer segmento de la ruta de la
+URL). `--max-per-seed` limita cuántos documentos puede aportar cada semilla/categoría.
+
+Para indexar el JSON resultante sobre el core `proyecto` (incluido en el reinicio, ver
+sección 1):
+
+```bash
+./solr/scripts/reset_y_cargar.sh --cargar crawler/documentos_web.json      # Linux/macOS
+.\solr\scripts\reset_y_cargar.ps1 --cargar crawler\documentos_web.json     # Windows
+```
+
+También existe `crawler/indexar.py` (lee el JSON, filtra a las claves del contrato de
+esquema, fuerza `id = url`, indexa por lotes) como alternativa si el core ya está arriba y
+solo se quiere reindexar sin recrear el contenedor.
 
 ## 3. Aplicación web (P3/P4)
 
-*Pendiente de que P3 entregue `SolrClient.php`/`index.php`.* Una vez entregado:
-
 ```bash
-php -S localhost:8000 -t web/
+php -S localhost:8010 -t web
 ```
+
+Se usa el puerto `8010` en vez del `8000` porque este último puede estar ocupado por otros
+servicios Docker locales. La URL de acceso es `http://localhost:8010/`. La app lee la URL
+de Solr desde la variable de entorno `SOLR_URL` (por defecto
+`http://localhost:8983/solr/proyecto`, ver `web/config.php`); para apuntar a otro host/
+puerto, exportar `SOLR_URL` antes de levantar el servidor PHP.
+
+### Autocompletado (R5) y estructura de clases
+
+El contrato de clases original asignaba `web/src/Sugerencias.php` a P4. Por decisión del
+equipo, esa lógica quedó enteramente en `web/api/suggest.php` (que llama directamente al
+handler `/suggest` de Solr) sin una capa de clase equivalente a `Ortografia`/`Facetas`: no
+hay `Sugerencias.php` en el repo, y no se va a crear.
+
+### `pagerank`
+
+El campo `pagerank` permanece en `solr/conf/schema.xml` (tipo `pfloat`, con `docValues`),
+pero **no se calcula en esta entrega** (el crawler no produce pagerank real) y el boost
+`bf=mul(pagerank,...)` fue retirado de `web/src/SolrClient.php`/`web/config.php`. R4 se
+demuestra con `qf`/`pf`/`ps`/`tie` y el toggle base/ponderado, sin pagerank.
 
 ## Contrato de esquema
 
-Ver `docs/CAMBIOS_ESQUEMA.md` para el detalle de campos, tipos y las decisiones de
-análisis lingüístico/sinonimia (`docs/P2_resultados.md`). Si tu parte necesita agregar un
-componente a `solrconfig.xml` (spellcheck, highlight, suggest), ver
-`solr/fragmentos/README.md`.
+El esquema vive en `solr/conf/schema.xml` (no `managed-schema`): decisión documentada en el
+propio archivo, usa `ClassicIndexSchemaFactory` para mantener el esquema versionado y
+editable por el equipo en vez de administrado dinámicamente por Solr. Ver también
+`docs/CAMBIOS_ESQUEMA.md` para el detalle de campos, tipos y las decisiones de análisis
+lingüístico/sinonimia (`docs/P2_resultados.md`). Los fragmentos de `solrconfig.xml`
+(spellcheck, highlight, suggest) ya están fusionados; ver `solr/fragmentos/README.md`
+para el estado y el procedimiento si hace falta modificarlos.
 
-## Empaquetado final (noche del 1 de diciembre)
+## Empaquetado final (ZIP de entrega, a mano)
 
-```bash
-python solr/scripts/empaquetar_zip.py <Apellido1Apellido2Apellido3Apellido4>
+No existe (ni se crea) `solr/scripts/empaquetar_zip.py`. El ZIP se arma manualmente:
+
+1. Nombre del archivo: `Apellido1Apellido2Apellido3Apellido4.zip` (apellidos del equipo).
+2. Incluir las carpetas: `crawler/`, `web/`, `solr/` (con `solr/conf/`, `solr/fragmentos/`,
+   `solr/scripts/`, `solr/datos_prueba/`), `tests/`, `docs/` (con `docs/capturas/` y
+   `docs/VIDEO.txt` ya completado).
+3. Excluir explícitamente: `.git/`, `.venv/`, `__pycache__/`, `referencias/` y cualquier
+   archivo temporal (`*.pyc`, logs de Docker, etc.).
+4. Comprimir la carpeta raíz del proyecto (no cada subcarpeta por separado) para que al
+   descomprimir se reconstruya la misma estructura relativa que usa este README.
+
+En Windows (PowerShell), por ejemplo:
+
+```powershell
+Compress-Archive -Path crawler,web,solr,tests,docs,README.md -DestinationPath ApellidosEquipo.zip
 ```
 
-Genera `<nombre>.zip` en la raíz del repo con todo el proyecto (excluyendo
-`referencias/`, `.git/`, `__pycache__/` y archivos temporales). Usar `--dry-run` para
-probar sin escribir el archivo.
+(ajustar la lista de rutas a lo que exista en la raíz; revisar el resultado antes de
+entregar para confirmar que no quedó nada de la lista de exclusión arriba).

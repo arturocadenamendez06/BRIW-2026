@@ -1,6 +1,10 @@
 <?php
 declare(strict_types=1);
 
+// Evita que avisos/deprecaciones de PHP (p. ej. en PHP 8.5) se filtren al HTML entregado.
+ini_set('display_errors', '0');
+ini_set('log_errors', '1');
+
 $config = require __DIR__ . '/config.php';
 require_once __DIR__ . '/src/SolrClient.php';
 if (file_exists(__DIR__ . '/src/Ortografia.php')) {
@@ -28,19 +32,15 @@ if ($vista === 'avanzada' && (!empty($_GET['todas']) || !empty($_GET['alguna']) 
     $q = trim((string)($_GET['q'] ?? ''));
 }
 
-// Filtros fq[] (P4 facetas)
-$fqActivos = [];
-if (isset($_GET['fq']) && is_array($_GET['fq'])) {
-    foreach ($_GET['fq'] as $fqItem) {
-        if (is_string($fqItem) && trim($fqItem) !== '') {
-            $fqActivos[] = trim($fqItem);
-        }
-    }
-}
+// Filtros de faceta (R7, P4): contrato único categoria[]/dominio[] -> fq de Solr,
+// con lista blanca de campos y escape, resuelto por Facetas::construirFq().
+$facetasObj = class_exists('Facetas') ? new Facetas($_GET) : null;
+$fqActivos  = $facetasObj !== null ? $facetasObj->construirFq() : [];
 
 $client = new SolrClient($config);
 $resultado = null;
 $sugerenciaOrtografica = null;
+$facetasPorCampo = [];
 
 if ($q !== '') {
     $resultado = $client->search($q, [
@@ -52,6 +52,10 @@ if ($q !== '') {
         'modo_rank'    => $modoRank,
         'debug'        => $debug,
     ]);
+
+    if ($facetasObj !== null) {
+        $facetasPorCampo = $facetasObj->parsearContadores(['facet_counts' => $resultado['facet_counts'] ?? []]);
+    }
 
     // R6 (P1): Sugerencia ortográfica cuando hay pocos o cero resultados
     if (class_exists('Ortografia') && ($resultado['numFound'] ?? 0) < 3) {
@@ -102,6 +106,11 @@ if ($q !== '') {
           <input type="checkbox" name="debug" value="1" <?= $debug ? 'checked' : '' ?>> Debug
         </label>
         <button type="submit" class="btn-primary">Buscar</button>
+        <?php if ($facetasObj !== null): ?>
+          <?php foreach ($facetasObj->camposOcultosParaFormulario() as $campoOculto): ?>
+            <input type="hidden" name="<?= htmlspecialchars($campoOculto['name'], ENT_QUOTES, 'UTF-8') ?>" value="<?= htmlspecialchars($campoOculto['value'], ENT_QUOTES, 'UTF-8') ?>">
+          <?php endforeach; ?>
+        <?php endif; ?>
       </form>
     </section>
 

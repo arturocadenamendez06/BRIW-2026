@@ -7,12 +7,12 @@ return [
     'rows_per_page'   => 10,
     'max_query_len'   => 400,
     'app_title'       => 'Buscador BRIW 2026',
-    // Ponderación por defecto (R4)
+    // Ponderación por defecto (R4). pagerank: campo presente en el esquema,
+    // no se calcula ni se usa como boost en esta entrega (ver docs/README.md).
     'ranking' => [
-        'qf'            => 'titulo^4 contenido',
-        'pf'            => 'titulo^8 contenido^2',
-        'ps'            => 2,
-        'tie'           => '0.1',
-        'pagerank_mult' => 10.0,
+        'qf'  => 'titulo^4 contenido',
+        'pf'  => 'titulo^8 contenido^2',
+        'ps'  => 2,
+        'tie' => '0.1',
     ],
 ];

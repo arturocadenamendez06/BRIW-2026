@@ -41,7 +41,21 @@ def category(url: str) -> str:
     return parts[0].lower() if parts else 'general'
 
 
-def extract(html: str, url: str, depth: int) -> tuple[dict | None, list[str]]:
+def parse_seeds(lines: list[str]) -> list[tuple[str, str | None]]:
+    """Parsea líneas de seeds.txt en formato 'URL<TAB>categoria' (categoria opcional).
+    Retrocompatible: una línea sin tab usa categoria=None (se deriva de la ruta de la URL)."""
+    seeds = []
+    for line in lines:
+        if '\t' in line:
+            url, cat = line.split('\t', 1)
+            cat = cat.strip().lower() or None
+        else:
+            url, cat = line, None
+        seeds.append((url.strip(), cat))
+    return seeds
+
+
+def extract(html: str, url: str, depth: int, categoria_semilla: str | None) -> tuple[dict | None, list[str]]:
     soup = BeautifulSoup(html, 'html.parser')
     links = [urljoin(url, a.get('href', '')) for a in soup.find_all('a', href=True)]
     for tag in soup(['script', 'style', 'nav', 'footer', 'header', 'aside', 'noscript', 'form', 'svg']):
@@ -56,7 +70,7 @@ def extract(html: str, url: str, depth: int) -> tuple[dict | None, list[str]]:
         return None, links
     p = urlparse(url)
     doc = {'id': url, 'url': url, 'titulo': (title or url)[:500],
-           'contenido': content[:200000], 'categoria': category(url),
+           'contenido': content[:200000], 'categoria': categoria_semilla or category(url),
            'dominio': p.hostname, 'profundidad': depth}
     return doc, links
 
@@ -92,13 +106,14 @@ class Robots:
         return (parser.can_fetch(self.agent, url), parser.crawl_delay(self.agent) or 0) if parser else (True, 0)
 
 
-def crawl(seeds: list[str], *, limit: int, depth_limit: int, delay: float, same_host: bool) -> list[dict]:
+def crawl(seeds: list[tuple[str, str | None]], *, limit: int, depth_limit: int, delay: float,
+          same_host: bool, max_per_seed: int | None = None) -> list[dict]:
     queue = deque()
     allowed_hosts = set()
-    for seed in seeds:
-        url = normalize(seed)
+    for seed_url, seed_cat in seeds:
+        url = normalize(seed_url)
         if url:
-            queue.append((url, 0))
+            queue.append((url, 0, seed_cat))
             allowed_hosts.add(urlparse(url).hostname)
     if not queue:
         raise ValueError('No hay URLs semilla válidas')
@@ -107,10 +122,14 @@ def crawl(seeds: list[str], *, limit: int, depth_limit: int, delay: float, same_
     robots = Robots(session, UA)
     visited = set()
     docs = []
+    docs_por_categoria: dict[str, int] = {}
     last_access: dict[str, float] = {}
     while queue and len(docs) < limit:
-        url, depth = queue.popleft()
+        url, depth, categoria_semilla = queue.popleft()
         if url in visited or depth > depth_limit:
+            continue
+        if (max_per_seed is not None and categoria_semilla is not None
+                and docs_por_categoria.get(categoria_semilla, 0) >= max_per_seed):
             continue
         visited.add(url)
         host = urlparse(url).hostname
@@ -140,19 +159,22 @@ def crawl(seeds: list[str], *, limit: int, depth_limit: int, delay: float, same_
                         raise ValueError('HTML demasiado grande')
                 response.encoding = response.encoding or response.apparent_encoding
                 html = bytes(data).decode(response.encoding or 'utf-8', errors='replace')
-            doc, links = extract(html, final_url, depth)
+            doc, links = extract(html, final_url, depth, categoria_semilla)
             if doc:
                 docs.append(doc)
-                LOGGER.info('[%d/%d] %s', len(docs), limit, final_url)
+                if categoria_semilla is not None:
+                    docs_por_categoria[categoria_semilla] = docs_por_categoria.get(categoria_semilla, 0) + 1
+                LOGGER.info('[%d/%d] (%s) %s', len(docs), limit, doc['categoria'], final_url)
             if depth < depth_limit:
                 for link in links:
                     n = normalize(link)
                     if n and n not in visited and (not same_host or urlparse(n).hostname in allowed_hosts):
                         if not re.search(r'\.(pdf|zip|png|jpg|jpeg|gif|svg|docx?|xlsx?|pptx?)(\?|$)', n, re.I):
-                            queue.append((n, depth + 1))
+                            queue.append((n, depth + 1, categoria_semilla))
         except (requests.RequestException, ValueError, UnicodeError) as exc:
             LOGGER.warning('No se pudo procesar %s: %s', url, exc)
-    LOGGER.info('Completado: documentos=%d, URLs visitadas=%d', len(docs), len(visited))
+    LOGGER.info('Completado: documentos=%d, URLs visitadas=%d, por categoria=%s',
+                len(docs), len(visited), docs_por_categoria)
     return docs
 
 
@@ -163,6 +185,8 @@ def main():
     ap.add_argument('--max-pages', type=int, default=200)
     ap.add_argument('--max-depth', type=int, default=4)
     ap.add_argument('--delay', type=float, default=1.0)
+    ap.add_argument('--max-per-seed', type=int, default=None,
+                     help='Cuota máxima de documentos por categoría de semilla (ver seeds.txt)')
     ap.add_argument('--allow-external', action='store_true')
     args = ap.parse_args()
     if args.max_pages < 1 or args.max_depth < 0 or args.delay < 0:
@@ -171,10 +195,11 @@ def main():
     log_path.parent.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s',
                         handlers=[logging.StreamHandler(), logging.FileHandler(log_path, encoding='utf-8')])
-    seeds = [line.strip() for line in Path(args.seeds).read_text(encoding='utf-8').splitlines()
+    lines = [line.strip() for line in Path(args.seeds).read_text(encoding='utf-8').splitlines()
              if line.strip() and not line.lstrip().startswith('#')]
+    seeds = parse_seeds(lines)
     docs = crawl(seeds, limit=args.max_pages, depth_limit=args.max_depth,
-                 delay=args.delay, same_host=not args.allow_external)
+                 delay=args.delay, same_host=not args.allow_external, max_per_seed=args.max_per_seed)
     target = Path(args.output)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(docs, ensure_ascii=False, indent=2), encoding='utf-8')

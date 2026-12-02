@@ -57,3 +57,10 @@ sostenible, sustentable
 tecnologia, tecnologico
 computadora, ordenador, pc
 celular, telefono movil, smartphone
+
+# Grupos añadidos para el corpus real del crawler (Wikipedia en español, ver
+# crawler/seeds.txt): computacion, tecnologia, energia, medio_ambiente, salud, educacion.
+# No se reutiliza ningún término ya presente en los grupos anteriores (evita mapeos
+# contradictorios en el mismo SynonymGraphFilter).
+educacion, ensenanza
+contaminacion atmosferica, polucion del aire

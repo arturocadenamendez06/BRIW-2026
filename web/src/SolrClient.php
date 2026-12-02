@@ -12,11 +12,10 @@ final class SolrClient
         $this->baseUrl = rtrim($config['solr_url'] ?? 'http://localhost:8983/solr/proyecto', '/');
         $this->handler = '/' . ltrim($config['search_handler'] ?? '/buscar', '/');
         $this->rankingConfig = $config['ranking'] ?? [
-            'qf'            => 'titulo^4 contenido',
-            'pf'            => 'titulo^8 contenido^2',
-            'ps'            => 2,
-            'tie'           => '0.1',
-            'pagerank_mult' => 10.0,
+            'qf'  => 'titulo^4 contenido',
+            'pf'  => 'titulo^8 contenido^2',
+            'ps'  => 2,
+            'tie' => '0.1',
         ];
     }
 
@@ -138,10 +137,6 @@ final class SolrClient
             $params['pf']  = $this->rankingConfig['pf'];
             $params['ps']  = $this->rankingConfig['ps'];
             $params['tie'] = $this->rankingConfig['tie'];
-            $mult = (float)$this->rankingConfig['pagerank_mult'];
-            if ($mult > 0) {
-                $params['bf'] = "if(exists(pagerank),mul(pagerank,{$mult}),0)";
-            }
             if (!$esBooleana) {
                 $params['mm'] = '2<-1 5<80%';
             }
@@ -307,7 +302,6 @@ final class SolrClient
         ]);
         $body = curl_exec($ch);
         $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
         if (!is_string($body) || ($code !== 200 && $code !== 400)) {
             return null;
         }

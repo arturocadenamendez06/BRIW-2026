@@ -109,14 +109,45 @@
 
   <!-- ===== FRAGMENTO P3: highlight (highlight.xml) — INICIO =====
        P3: usar hl.method=unified; los campos "titulo" y "contenido" ya tienen
-       termVectors+termPositions+termOffsets en schema.xml, listos para el unified highlighter.
-       Pegar aquí el <searchComponent name="highlight"> o los defaults de hl en /buscar. -->
+       termVectors+termPositions+termOffsets en schema.xml, listos para el unified highlighter. -->
+  <searchComponent class="solr.HighlightComponent" name="highlight">
+    <highlighting>
+      <boundaryScanner name="default" default="true" class="solr.highlight.SimpleBoundaryScanner">
+        <lst name="defaults">
+          <str name="hl.bs.maxScan">10</str>
+          <str name="hl.bs.chars">.,!? &#9;&#10;&#13;</str>
+        </lst>
+      </boundaryScanner>
+    </highlighting>
+  </searchComponent>
   <!-- ===== FRAGMENTO P3: highlight (highlight.xml) — FIN ===== -->
 
   <!-- ===== FRAGMENTO P4: suggest (suggest.xml) — INICIO =====
-       P4: puede basarse en el campo "sugerencia" (text_sugerencia, ya con copyField desde
-       "titulo") o en un SuggestComponent con lookup sobre ese mismo campo.
-       Pegar aquí el <searchComponent name="suggest"> y el <requestHandler name="/suggest">. -->
+       P4: basado en el campo "sugerencia" (text_sugerencia, copyField desde "titulo").
+       buildOnStartup/buildOnCommit reconstruyen el suggester automáticamente al cargar datos,
+       sin paso manual adicional. -->
+  <searchComponent name="suggest" class="solr.SuggestComponent">
+    <lst name="suggester">
+      <str name="name">sugerenciaSuggester</str>
+      <str name="lookupImpl">FuzzyLookupFactory</str>
+      <str name="dictionaryImpl">DocumentDictionaryFactory</str>
+      <str name="field">sugerencia</str>
+      <str name="suggestAnalyzerFieldType">text_sugerencia</str>
+      <str name="buildOnStartup">true</str>
+      <str name="buildOnCommit">true</str>
+    </lst>
+  </searchComponent>
+
+  <requestHandler name="/suggest" class="solr.SearchHandler" startup="lazy">
+    <lst name="defaults">
+      <str name="suggest">true</str>
+      <str name="suggest.count">5</str>
+      <str name="suggest.dictionary">sugerenciaSuggester</str>
+    </lst>
+    <arr name="components">
+      <str>suggest</str>
+    </arr>
+  </requestHandler>
   <!-- ===== FRAGMENTO P4: suggest (suggest.xml) — FIN ===== -->
 
 </config>

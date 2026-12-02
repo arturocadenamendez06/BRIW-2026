@@ -91,6 +91,7 @@ if ($q !== '') {
             type="search"
             id="q"
             name="q"
+            style="width: 700px;"
             value="<?= htmlspecialchars($q, ENT_QUOTES, 'UTF-8') ?>"
             placeholder="Busca en español (soporta AND, OR, NOT, &quot;frase exacta&quot;, +obligatorio, -excluido)…"
             maxlength="<?= (int)$config['max_query_len'] ?>"

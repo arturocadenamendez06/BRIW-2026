@@ -1,0 +1,5 @@
+# 1. Levantar Solr y cargar el corpus (crea el core y construye el autocompletado)
+.\solr\scripts\reset_y_cargar.ps1 -Cargar crawler\documentos_web.json
+
+# 2. Levantar la app web
+php -S localhost:8010 -t web

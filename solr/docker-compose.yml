@@ -1,0 +1,21 @@
+services:
+  solr:
+    image: solr:10.0.0
+    container_name: proyecto-solr
+    ports:
+      - "8983:8983"
+    volumes:
+      - solr_data:/var/solr
+      - ./conf:/opt/solr-config/proyecto/conf
+    command: ["solr-precreate", "proyecto", "/opt/solr-config/proyecto"]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8983/solr/proyecto/admin/ping || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+    restart: unless-stopped
+
+volumes:
+  solr_data:
+    name: proyecto_solr_data

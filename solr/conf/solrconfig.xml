@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  solrconfig.xml del core "proyecto" (BRIW 2026).
+  Propiedad de la Parte 2. Fusiona aquí los fragmentos de P1/P3/P4 dentro de los bloques
+  marcados (ver solr/fragmentos/README.md); no edites fuera de esos bloques sin avisar al equipo.
+-->
+<config>
+
+  <luceneMatchVersion>10.0.0</luceneMatchVersion>
+
+  <!-- Esquema estático y versionado: ver justificación en schema.xml -->
+  <schemaFactory class="ClassicIndexSchemaFactory"/>
+
+  <dataDir>${solr.data.dir:}</dataDir>
+
+  <directoryFactory name="DirectoryFactory" class="${solr.directoryFactory:solr.NRTCachingDirectoryFactory}"/>
+  <codecFactory class="solr.SchemaCodecFactory"/>
+
+  <updateHandler class="solr.DirectUpdateHandler2">
+    <updateLog>
+      <str name="dir">${solr.ulog.dir:}</str>
+    </updateLog>
+    <autoCommit>
+      <maxTime>${solr.autoCommit.maxTime:15000}</maxTime>
+      <openSearcher>false</openSearcher>
+    </autoCommit>
+    <autoSoftCommit>
+      <maxTime>${solr.autoSoftCommit.maxTime:1000}</maxTime>
+    </autoSoftCommit>
+  </updateHandler>
+
+  <query>
+    <maxBooleanClauses>1024</maxBooleanClauses>
+    <filterCache class="solr.CaffeineCache" size="512" initialSize="512" autowarmCount="0"/>
+    <queryResultCache class="solr.CaffeineCache" size="512" initialSize="512" autowarmCount="0"/>
+    <documentCache class="solr.CaffeineCache" size="512" initialSize="512" autowarmCount="0"/>
+    <useColdSearcher>true</useColdSearcher>
+  </query>
+
+  <requestDispatcher>
+    <requestParsers enableRemoteStreaming="false" multipartUploadLimitInKB="2048000" formdataUploadLimitInKB="2048"/>
+    <httpCaching never304="true"/>
+  </requestDispatcher>
+
+  <requestHandler name="/select" class="solr.SearchHandler">
+    <lst name="defaults">
+      <str name="df">_texto_</str>
+      <str name="wt">json</str>
+      <int name="rows">10</int>
+    </lst>
+  </requestHandler>
+
+  <requestHandler name="/update" class="solr.UpdateRequestHandler"/>
+
+  <requestHandler name="/admin/ping" class="solr.PingRequestHandler">
+    <lst name="invariants">
+      <str name="q">*:*</str>
+    </lst>
+  </requestHandler>
+
+  <!--
+    Handler base de búsqueda (R3/R4 los afina P3 con parámetros de request).
+    defType=edismax, boost en titulo, df=_texto_ como respaldo, mm permisivo por defecto.
+  -->
+  <requestHandler name="/buscar" class="solr.SearchHandler">
+    <lst name="defaults">
+      <str name="defType">edismax</str>
+      <str name="qf">titulo^4 contenido</str>
+      <str name="df">_texto_</str>
+      <str name="q.op">OR</str>
+      <str name="mm">2&lt;-1 5&lt;80%</str>
+      <int name="rows">10</int>
+      <str name="wt">json</str>
+    </lst>
+  </requestHandler>
+
+  <!-- ===== FRAGMENTO P1: spellcheck (spell.xml) — INICIO =====
+       P1: su searchComponent "spellcheck" debe apuntar a field="texto_spell".
+       Pegar aquí el <searchComponent> y, si aplica, el <requestHandler name="/spell">
+       o los <arr name="last-components"> que agreguen spellcheck a un handler existente. -->
+  <!-- ===== FRAGMENTO P1: spellcheck (spell.xml) — FIN ===== -->
+
+  <!-- ===== FRAGMENTO P3: highlight (highlight.xml) — INICIO =====
+       P3: usar hl.method=unified; los campos "titulo" y "contenido" ya tienen
+       termVectors+termPositions+termOffsets en schema.xml, listos para el unified highlighter.
+       Pegar aquí el <searchComponent name="highlight"> o los defaults de hl en /buscar. -->
+  <!-- ===== FRAGMENTO P3: highlight (highlight.xml) — FIN ===== -->
+
+  <!-- ===== FRAGMENTO P4: suggest (suggest.xml) — INICIO =====
+       P4: puede basarse en el campo "sugerencia" (text_sugerencia, ya con copyField desde
+       "titulo") o en un SuggestComponent con lookup sobre ese mismo campo.
+       Pegar aquí el <searchComponent name="suggest"> y el <requestHandler name="/suggest">. -->
+  <!-- ===== FRAGMENTO P4: suggest (suggest.xml) — FIN ===== -->
+
+</config>

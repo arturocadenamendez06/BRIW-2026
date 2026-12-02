@@ -1,0 +1,23 @@
+<!-- Fragmento P3: Unified Highlighter para R8 -->
+<searchComponent class="solr.HighlightComponent" name="highlight">
+  <highlighting>
+    <boundaryScanner name="default" default="true" class="solr.highlight.SimpleBoundaryScanner">
+      <lst name="defaults">
+        <str name="hl.bs.maxScan">10</str>
+        <str name="hl.bs.chars">.,!? &#9;&#10;&#13;</str>
+      </lst>
+    </boundaryScanner>
+  </highlighting>
+</searchComponent>
+
+<!-- Defaults sugeridos para agregar en <requestHandler name="/buscar"> -->
+<!--
+  <str name="hl">true</str>
+  <str name="hl.method">unified</str>
+  <str name="hl.fl">titulo,contenido</str>
+  <int name="hl.snippets">2</int>
+  <int name="hl.fragsize">180</int>
+  <str name="hl.tag.pre">&lt;mark&gt;</str>
+  <str name="hl.tag.post">&lt;/mark&gt;</str>
+  <str name="hl.requireFieldMatch">false</str>
+-->

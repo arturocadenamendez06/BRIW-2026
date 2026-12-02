@@ -78,6 +78,33 @@
        P1: su searchComponent "spellcheck" debe apuntar a field="texto_spell".
        Pegar aquí el <searchComponent> y, si aplica, el <requestHandler name="/spell">
        o los <arr name="last-components"> que agreguen spellcheck a un handler existente. -->
+
+  <searchComponent name="spellcheck" class="solr.SpellCheckComponent">
+    <lst name="spellchecker">
+      <str name="name">default</str>
+      <str name="field">texto_spell</str>
+      <str name="classname">solr.DirectSolrSpellChecker</str>
+      <int name="minQueryLength">3</int>
+      <float name="accuracy">0.5</float>
+      <int name="maxEdits">2</int>
+      <int name="minPrefix">1</int>
+    </lst>
+  </searchComponent>
+  <requestHandler name="/spell" class="solr.SearchHandler">
+    <lst name="defaults">
+      <str name="df">_texto_</str>
+      <str name="wt">json</str>
+      <str name="spellcheck">true</str>
+      <str name="spellcheck.dictionary">default</str>
+      <str name="spellcheck.collate">true</str>
+      <int name="spellcheck.maxCollations">3</int>
+      <int name="spellcheck.count">5</int>
+      <int name="rows">0</int>
+    </lst>
+    <arr name="last-components"><str>spellcheck</str></arr>
+  </requestHandler>
+
+
   <!-- ===== FRAGMENTO P1: spellcheck (spell.xml) — FIN ===== -->
 
   <!-- ===== FRAGMENTO P3: highlight (highlight.xml) — INICIO =====
@@ -93,3 +120,4 @@
   <!-- ===== FRAGMENTO P4: suggest (suggest.xml) — FIN ===== -->
 
 </config>
+

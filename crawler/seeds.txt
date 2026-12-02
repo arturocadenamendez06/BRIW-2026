@@ -1,0 +1,2 @@
+# Sitio web público en español. Cambiar si robots.txt impide el crawling.
+https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n

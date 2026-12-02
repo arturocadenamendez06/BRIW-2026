@@ -66,8 +66,20 @@ if [[ -n "$CARGA" ]]; then
     --data-binary "@$CARGA"
   echo ""
   echo "==> Carga completada."
+
+  # Construir el diccionario de autocompletado
+  echo "==> Construyendo diccionario de autocompletado..."
+
+  curl -fsS --max-time 60 \
+    "$BASE_URL/$CORE/suggest?suggest=true&suggest.build=true&wt=json"
+
+  echo ""
+  echo "==> Diccionario de autocompletado construido."
+
 else
   echo "==> Sin --cargar: el core queda vacío."
 fi
 
 echo "==> Listo."
+
+

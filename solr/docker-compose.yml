@@ -7,6 +7,16 @@ services:
     volumes:
       - solr_data:/var/solr
       - ./conf:/opt/solr-config/proyecto/conf
+
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
     command: ["solr-precreate", "proyecto", "/opt/solr-config/proyecto"]
     healthcheck:
       test: ["CMD-SHELL", "curl -sf http://localhost:8983/solr/proyecto/admin/ping || exit 1"]

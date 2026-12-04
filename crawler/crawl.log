@@ -1,0 +1,977 @@
+2026-12-01 19:25:08,141 INFO [1/10] https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:25:09,115 INFO [2/10] https://es.wikipedia.org/wiki/Wikipedia:Portada
+2026-12-01 19:25:10,403 INFO [3/10] https://es.wikipedia.org/wiki/Portal:Comunidad
+2026-12-01 19:25:11,647 INFO [4/10] https://es.wikipedia.org/wiki/Portal:Actualidad
+2026-12-01 19:25:12,704 INFO [5/10] https://es.wikipedia.org/wiki/Especial:CambiosRecientes
+2026-12-01 19:25:14,093 INFO [6/10] https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasNuevas
+2026-12-01 19:25:15,289 INFO [7/10] https://es.wikipedia.org/wiki/Congreso_Vegano
+2026-12-01 19:25:16,416 INFO [8/10] https://es.wikipedia.org/wiki/Ayuda:Contenidos
+2026-12-01 19:25:17,489 INFO [9/10] https://es.wikipedia.org/wiki/Wikipedia:Informes_de_error
+2026-12-01 19:25:18,845 INFO [10/10] https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasEspeciales
+2026-12-01 19:25:18,851 INFO Completado: documentos=10, URLs visitadas=10
+2026-12-01 19:26:27,306 INFO [1/200] https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:26:28,263 INFO [2/200] https://es.wikipedia.org/wiki/Wikipedia:Portada
+2026-12-01 19:26:29,406 INFO [3/200] https://es.wikipedia.org/wiki/Portal:Comunidad
+2026-12-01 19:26:30,470 INFO [4/200] https://es.wikipedia.org/wiki/Portal:Actualidad
+2026-12-01 19:26:31,526 INFO [5/200] https://es.wikipedia.org/wiki/Especial:CambiosRecientes
+2026-12-01 19:26:32,775 INFO [6/200] https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasNuevas
+2026-12-01 19:26:33,996 INFO [7/200] https://es.wikipedia.org/wiki/NA-2330
+2026-12-01 19:26:35,112 INFO [8/200] https://es.wikipedia.org/wiki/Ayuda:Contenidos
+2026-12-01 19:26:36,191 INFO [9/200] https://es.wikipedia.org/wiki/Wikipedia:Informes_de_error
+2026-12-01 19:26:37,324 INFO [10/200] https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasEspeciales
+2026-12-01 19:26:38,407 INFO [11/200] https://es.wikipedia.org/wiki/Especial:Buscar
+2026-12-01 19:26:38,410 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-01 19:26:38,410 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-01 19:26:39,651 INFO [12/200] https://es.wikipedia.org/wiki/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:26:40,817 INFO [13/200] https://es.wikipedia.org/wiki/Discusi%C3%B3n:B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:26:40,827 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit
+2026-12-01 19:26:40,828 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=history
+2026-12-01 19:26:42,186 INFO [14/200] https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:26:43,146 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n: 404 Client Error: Not Found for url: https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:26:43,148 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&oldid=174095569
+2026-12-01 19:26:43,148 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=info
+2026-12-01 19:26:43,149 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&id=174095569&wpFormIdentifier=titleform
+2026-12-01 19:26:43,149 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FB%25C3%25BAsqueda_y_recuperaci%25C3%25B3n_de_informaci%25C3%25B3n
+2026-12-01 19:26:43,150 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&useparsoid=0
+2026-12-01 19:26:43,151 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-01 19:26:43,151 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=show-download-screen
+2026-12-01 19:26:43,152 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Recuperaci%C3%B3n_de_informaci%C3%B3n&redirect=no
+2026-12-01 19:26:44,700 INFO [15/200] https://es.wikipedia.org/wiki/Wikipedia:VER
+2026-12-01 19:26:45,742 INFO [16/200] https://es.wikipedia.org/wiki/Wikipedia:FF
+2026-12-01 19:26:47,024 INFO [17/200] https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_(memoria)
+2026-12-01 19:26:48,053 INFO [18/200] https://es.wikipedia.org/wiki/Metadatos
+2026-12-01 19:26:49,139 INFO [19/200] https://es.wikipedia.org/wiki/Base_de_datos
+2026-12-01 19:26:50,385 INFO [20/200] https://es.wikipedia.org/wiki/Internet
+2026-12-01 19:26:51,180 INFO [21/200] https://es.wikipedia.org/wiki/Intranet
+2026-12-01 19:26:52,257 INFO [22/200] https://es.wikipedia.org/wiki/Psicolog%C3%ADa_cognitiva
+2026-12-01 19:26:53,352 INFO [23/200] https://es.wikipedia.org/wiki/Dise%C3%B1o_de_la_informaci%C3%B3n?action=edit&redlink=1
+2026-12-01 19:26:54,812 INFO [24/200] https://es.wikipedia.org/wiki/Inteligencia_artificial
+2026-12-01 19:26:55,664 INFO [25/200] https://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica
+2026-12-01 19:26:56,689 INFO [26/200] https://es.wikipedia.org/wiki/Semi%C3%B3tica
+2026-12-01 19:26:57,818 INFO [27/200] https://es.wikipedia.org/wiki/Inform%C3%A1tica
+2026-12-01 19:26:58,940 INFO [28/200] https://es.wikipedia.org/wiki/Biblioteconom%C3%ADa
+2026-12-01 19:27:00,039 INFO [29/200] https://es.wikipedia.org/wiki/Archiv%C3%ADstica
+2026-12-01 19:27:01,066 INFO [30/200] https://es.wikipedia.org/wiki/Documentaci%C3%B3n
+2026-12-01 19:27:02,298 INFO [31/200] https://es.wikipedia.org/wiki/Sistemas_de_informaci%C3%B3n
+2026-12-01 19:27:03,470 INFO [32/200] https://es.wikipedia.org/wiki/Bibliotec%C3%B3logos
+2026-12-01 19:27:03,481 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=1
+2026-12-01 19:27:04,583 INFO [33/200] https://es.wikipedia.org/wiki/Como_podr%C3%ADamos_pensar
+2026-12-01 19:27:05,763 INFO [34/200] https://es.wikipedia.org/wiki/Vannevar_Bush
+2026-12-01 19:27:06,834 INFO [35/200] https://es.wikipedia.org/wiki/Cranfield
+2026-12-01 19:27:08,029 INFO [36/200] https://es.wikipedia.org/wiki/Motor_de_b%C3%BAsqueda
+2026-12-01 19:27:09,130 INFO [37/200] https://es.wikipedia.org/wiki/Obsolescencia
+2026-12-01 19:27:10,328 INFO [38/200] https://es.wikipedia.org/wiki/Software
+2026-12-01 19:27:11,333 INFO [39/200] https://es.wikipedia.org/wiki/Buscador
+2026-12-01 19:27:12,820 INFO [40/200] https://es.wikipedia.org/wiki/Google
+2026-12-01 19:27:13,455 INFO [41/200] https://es.wikipedia.org/wiki/Google_Desktop_Search
+2026-12-01 19:27:15,493 INFO [42/200] https://es.wikipedia.org/wiki/Lycos
+2026-12-01 19:27:16,734 INFO [43/200] https://es.wikipedia.org/wiki/Copernic?action=edit&redlink=1
+2026-12-01 19:27:18,129 INFO [44/200] https://es.wikipedia.org/wiki/Tabla_de_verdad
+2026-12-01 19:27:19,576 INFO [45/200] https://es.wikipedia.org/wiki/Gerard_Salton
+2026-12-01 19:27:20,741 INFO [46/200] https://es.wikipedia.org/wiki/W_Bruce_Croft?action=edit&redlink=1
+2026-12-01 19:27:21,989 INFO [47/200] https://es.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones
+2026-12-01 19:27:23,186 INFO [48/200] https://es.wikipedia.org/wiki/Keith_van_Rijsbergen
+2026-12-01 19:27:24,322 INFO [49/200] https://es.wikipedia.org/wiki/Ricardo_Baeza-Yates?action=edit&redlink=1
+2026-12-01 19:27:24,326 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=2
+2026-12-01 19:27:25,456 INFO [50/200] https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:27:25,462 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=3
+2026-12-01 19:27:25,462 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=4
+2026-12-01 19:27:25,462 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=5
+2026-12-01 19:27:25,462 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=6
+2026-12-01 19:27:25,463 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=7
+2026-12-01 19:27:25,463 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=8
+2026-12-01 19:27:25,463 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=9
+2026-12-01 19:27:25,463 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=10
+2026-12-01 19:27:25,464 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=11
+2026-12-01 19:27:26,543 INFO [51/200] https://es.wikipedia.org/wiki/Modelo_Booleano?action=edit&redlink=1
+2026-12-01 19:27:27,850 INFO [52/200] https://es.wikipedia.org/wiki/Modelo_Booleano_Extendido
+2026-12-01 19:27:28,969 INFO [53/200] https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_difusa
+2026-12-01 19:27:30,167 INFO [54/200] https://es.wikipedia.org/wiki/Modelo_Vectorial?action=edit&redlink=1
+2026-12-01 19:27:31,508 INFO [55/200] https://es.wikipedia.org/wiki/Modelo_Vectorial_Generalizado
+2026-12-01 19:27:33,123 INFO [56/200] https://es.wikipedia.org/wiki/Indexaci%C3%B3n_Sem%C3%A1ntica_Latente
+2026-12-01 19:27:34,248 INFO [57/200] https://es.wikipedia.org/wiki/Modelo_de_independencia_binaria
+2026-12-01 19:27:35,492 INFO [58/200] https://es.wikipedia.org/wiki/Modelo_de_Relevancia_Probabil%C3%ADstico?action=edit&redlink=1
+2026-12-01 19:27:36,675 INFO [59/200] https://es.wikipedia.org/wiki/Redes_de_Inferencia
+2026-12-01 19:27:37,843 INFO [60/200] https://es.wikipedia.org/wiki/Redes_de_Creencia
+2026-12-01 19:27:37,846 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=12
+2026-12-01 19:27:37,847 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=13
+2026-12-01 19:27:37,847 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=14
+2026-12-01 19:27:37,847 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=15
+2026-12-01 19:27:38,985 INFO [61/200] https://es.wikipedia.org/wiki/Wikipedia:Texto_de_la_Licencia_de_documentaci%C3%B3n_libre_de_GNU
+2026-12-01 19:27:40,062 INFO [62/200] https://es.wikipedia.org/wiki/Control_de_autoridades
+2026-12-01 19:27:41,186 INFO [63/200] https://es.wikipedia.org/wiki/Wikidata
+2026-12-01 19:27:42,342 INFO [64/200] https://es.wikipedia.org/wiki/Wikimedia_Commons
+2026-12-01 19:27:44,067 INFO [65/200] https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Espa%C3%B1a
+2026-12-01 19:27:44,986 INFO [66/200] https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Francia
+2026-12-01 19:27:46,029 INFO [67/200] https://es.wikipedia.org/wiki/Gemeinsame_Normdatei
+2026-12-01 19:27:47,101 INFO [68/200] https://es.wikipedia.org/wiki/Library_of_Congress_Control_Number
+2026-12-01 19:27:48,232 INFO [69/200] https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_la_Dieta
+2026-12-01 19:27:49,297 INFO [70/200] https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_la_Rep%C3%BAblica_Checa
+2026-12-01 19:27:50,515 INFO [71/200] https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Israel
+2026-12-01 19:27:51,634 INFO [72/200] https://es.wikipedia.org/wiki/Art_&_Architecture_Thesaurus
+2026-12-01 19:27:53,079 INFO [73/200] https://es.wikipedia.org/wiki/Enciclopedia_Brit%C3%A1nica
+2026-12-01 19:27:54,589 INFO [74/200] https://es.wikipedia.org/wiki/Biblioteca_Virtual_del_Patrimonio_Bibliogr%C3%A1fico
+2026-12-01 19:27:55,786 INFO [75/200] https://es.wikipedia.org/wiki/Medical_Subject_Headings
+2026-12-01 19:27:55,792 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Búsqueda_y_recuperación_de_información&oldid=174095569
+2026-12-01 19:27:56,891 INFO [76/200] https://es.wikipedia.org/wiki/Especial:Categor%C3%ADas
+2026-12-01 19:27:58,171 INFO [77/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Ling%C3%BC%C3%ADstica_computacional
+2026-12-01 19:27:59,309 INFO [78/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Gesti%C3%B3n_de_informaci%C3%B3n
+2026-12-01 19:28:00,611 INFO [79/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_que_necesitan_referencias_adicionales
+2026-12-01 19:28:01,752 INFO [80/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Referenciar_(a%C3%BAn_sin_clasificar)
+2026-12-01 19:28:03,106 INFO [81/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:P%C3%A1ginas_con_traducciones_del_ingl%C3%A9s
+2026-12-01 19:28:04,377 INFO [82/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_BNE
+2026-12-01 19:28:05,700 INFO [83/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_BNF
+2026-12-01 19:28:06,963 INFO [84/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_GND
+2026-12-01 19:28:08,235 INFO [85/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_LCCN
+2026-12-01 19:28:09,506 INFO [86/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_AAT
+2026-12-01 19:28:10,837 INFO [87/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Art%C3%ADculos_con_identificadores_BVPB
+2026-12-01 19:28:11,968 INFO [88/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Wikipedia:Control_de_autoridades_con_14_elementos
+2026-12-01 19:28:13,121 INFO [89/200] https://es.wikipedia.org/wiki/Wikipedia:Texto_de_la_Licencia_Creative_Commons_Atribuci%C3%B3n-CompartirIgual_4.0_Internacional
+2026-12-01 19:28:14,348 INFO [90/200] https://es.wikipedia.org/wiki/Wikipedia:Acerca_de
+2026-12-01 19:28:15,567 INFO [91/200] https://es.wikipedia.org/wiki/Wikipedia:Limitaci%C3%B3n_general_de_responsabilidad
+2026-12-01 19:28:15,574 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&mobileaction=toggle_view_mobile
+2026-12-01 19:28:15,575 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Wikipedia%3APortada
+2026-12-01 19:28:15,575 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Wikipedia%3APortada
+2026-12-01 19:28:16,697 INFO [92/200] https://es.wikipedia.org/wiki/Wikipedia_discusi%C3%B3n:Portada
+2026-12-01 19:28:16,697 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Wikipedia:Portada&action=edit
+2026-12-01 19:28:16,698 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Wikipedia:Portada&action=history
+2026-12-01 19:28:18,094 INFO [93/200] https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Wikipedia:Portada
+2026-12-01 19:28:19,671 INFO [94/200] https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Wikipedia:Portada
+2026-12-01 19:28:19,671 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Wikipedia:Portada&oldid=175393790
+2026-12-01 19:28:19,672 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Wikipedia:Portada&action=info
+2026-12-01 19:28:19,672 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FWikipedia%3APortada
+2026-12-01 19:28:19,673 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Wikipedia:Portada&useparsoid=0
+2026-12-01 19:28:19,673 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Wikipedia%3APortada
+2026-12-01 19:28:19,674 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Wikipedia%3APortada&action=show-download-screen
+2026-12-01 19:28:20,822 INFO [95/200] https://es.wikipedia.org/wiki/Wikipedia:Bienvenidos
+2026-12-01 19:28:22,019 INFO [96/200] https://es.wikipedia.org/wiki/Ayuda:Introducci%C3%B3n
+2026-12-01 19:28:23,139 INFO [97/200] https://es.wikipedia.org/wiki/Especial:Estad%C3%ADsticas
+2026-12-01 19:28:24,434 INFO [98/200] https://es.wikipedia.org/wiki/Wikipedia_en_espa%C3%B1ol
+2026-12-01 19:28:25,507 INFO [99/200] https://es.wikipedia.org/wiki/Wikipedia:Caf%C3%A9
+2026-12-01 19:28:26,665 INFO [100/200] https://es.wikipedia.org/wiki/Ayuda:C%C3%B3mo_puedes_colaborar
+2026-12-01 19:28:27,849 INFO [101/200] https://es.wikipedia.org/wiki/Wikipedia:Contacto
+2026-12-01 19:28:29,198 INFO [102/200] https://es.wikipedia.org/wiki/Ascenso_de_Adolf_Hitler_al_poder
+2026-12-01 19:28:30,495 INFO [103/200] https://es.wikipedia.org/wiki/Adolf_Hitler
+2026-12-01 19:28:31,039 INFO [104/200] https://es.wikipedia.org/wiki/Sturmabteilung
+2026-12-01 19:28:32,191 INFO [105/200] https://es.wikipedia.org/wiki/Canciller_de_Alemania
+2026-12-01 19:28:33,294 INFO [106/200] https://es.wikipedia.org/wiki/Reichspr%C3%A4sident
+2026-12-01 19:28:34,679 INFO [107/200] https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_Weimar
+2026-12-01 19:28:35,596 INFO [108/200] https://es.wikipedia.org/wiki/Paul_von_Hindenburg
+2026-12-01 19:28:36,611 INFO [109/200] https://es.wikipedia.org/wiki/Franz_von_Papen
+2026-12-01 19:28:37,848 INFO [110/200] https://es.wikipedia.org/wiki/Nazi
+2026-12-01 19:28:38,694 INFO [111/200] https://es.wikipedia.org/wiki/Kurt_von_Schleicher
+2026-12-01 19:28:39,942 INFO [112/200] https://es.wikipedia.org/wiki/Partido_Nazi
+2026-12-01 19:28:40,988 INFO [113/200] https://es.wikipedia.org/wiki/Elecciones_federales_de_Alemania_de_noviembre_de_1932
+2026-12-01 19:28:42,094 INFO [114/200] https://es.wikipedia.org/wiki/Reichstag_(Rep%C3%BAblica_de_Weimar)
+2026-12-01 19:28:43,265 INFO [115/200] https://es.wikipedia.org/wiki/Machtergreifung
+2026-12-01 19:28:44,431 INFO [116/200] https://es.wikipedia.org/wiki/Henry_Ashby_Turner
+2026-12-01 19:28:46,085 INFO [117/200] https://es.wikipedia.org/wiki/Tercer_Reich
+2026-12-01 19:28:46,642 INFO [118/200] https://es.wikipedia.org/wiki/Gran_Depresi%C3%B3n
+2026-12-01 19:28:47,985 INFO [119/200] https://es.wikipedia.org/wiki/Wikipedia:Art%C3%ADculos_destacados/%C3%8Dndice
+2026-12-01 19:28:49,542 INFO [120/200] https://es.wikipedia.org/wiki/Wikipedia:Candidatos_a_art%C3%ADculos_destacados
+2026-12-01 19:28:51,046 INFO [121/200] https://es.wikipedia.org/wiki/Chris_Pratt
+2026-12-01 19:28:51,932 INFO [122/200] https://es.wikipedia.org/wiki/Chris_Evans
+2026-12-01 19:28:53,461 INFO [123/200] https://es.wikipedia.org/wiki/Margot_Robbie
+2026-12-01 19:28:54,843 INFO [124/200] https://es.wikipedia.org/wiki/Revolver_(%C3%A1lbum)
+2026-12-01 19:28:55,395 INFO [125/200] https://es.wikipedia.org/wiki/%C3%81lbum_de_estudio
+2026-12-01 19:28:56,859 INFO [126/200] https://es.wikipedia.org/wiki/Rock
+2026-12-01 19:28:58,242 INFO [127/200] https://es.wikipedia.org/wiki/The_Beatles
+2026-12-01 19:28:58,723 INFO [128/200] https://es.wikipedia.org/wiki/Sencillo
+2026-12-01 19:28:59,856 INFO [129/200] https://es.wikipedia.org/wiki/Lado_A_y_lado_B
+2026-12-01 19:29:01,038 INFO [130/200] https://es.wikipedia.org/wiki/Eleanor_Rigby
+2026-12-01 19:29:02,048 INFO [131/200] https://es.wikipedia.org/wiki/Yellow_Submarine_(canci%C3%B3n)
+2026-12-01 19:29:03,568 INFO [132/200] https://es.wikipedia.org/wiki/Rubber_Soul
+2026-12-01 19:29:04,485 INFO [133/200] https://es.wikipedia.org/wiki/M%C3%BAsica_popular
+2026-12-01 19:29:05,630 INFO [134/200] https://es.wikipedia.org/wiki/Estilo_musical
+2026-12-01 19:29:07,709 INFO [135/200] https://es.wikipedia.org/wiki/Wikipedia:Art%C3%ADculos_buenos/%C3%8Dndice
+2026-12-01 19:29:08,489 INFO [136/200] https://es.wikipedia.org/wiki/Wikipedia:Selecci%C3%B3n_de_art%C3%ADculos_buenos/nominaciones
+2026-12-01 19:29:09,551 INFO [137/200] https://es.wikipedia.org/wiki/Shepseskara
+2026-12-01 19:29:10,715 INFO [138/200] https://es.wikipedia.org/wiki/Modernismo_en_Mil%C3%A1n
+2026-12-01 19:29:11,778 INFO [139/200] https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Deportivo_Tenerife
+2026-12-01 19:29:12,802 INFO [140/200] https://es.wikipedia.org/wiki/Wikipedia:Recurso_del_d%C3%ADa
+2026-12-01 19:29:13,861 INFO [141/200] https://es.wikipedia.org/wiki/P%C3%A9ndulo_de_Newton
+2026-12-01 19:29:15,034 INFO [142/200] https://es.wikipedia.org/wiki/Conservaci%C3%B3n_de_la_energ%C3%ADa
+2026-12-01 19:29:16,227 INFO [143/200] https://es.wikipedia.org/wiki/Cantidad_de_movimiento
+2026-12-01 19:29:17,253 INFO [144/200] https://es.wikipedia.org/wiki/Campeonato_Europeo_de_Balonmano_Femenino_de_2026
+2026-12-01 19:29:18,379 INFO [145/200] https://es.wikipedia.org/wiki/Super_Liga_de_Uzbekist%C3%A1n_2026
+2026-12-01 19:29:19,210 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_Sub-17_de_2026: HTML demasiado grande
+2026-12-01 19:29:20,590 INFO [146/200] https://es.wikipedia.org/wiki/Anexo:Fallecidos_en_2026
+2026-12-01 19:29:21,774 INFO [147/200] https://es.wikipedia.org/wiki/Warren_Buffett
+2026-12-01 19:29:22,790 INFO [148/200] https://es.wikipedia.org/wiki/Ra%C3%BAl_Perrone
+2026-12-01 19:29:24,082 INFO [149/200] https://es.wikipedia.org/wiki/Michael_Caine
+2026-12-01 19:29:24,994 INFO [150/200] https://es.wikipedia.org/wiki/Hugo_Curto
+2026-12-01 19:29:26,217 INFO [151/200] https://es.wikipedia.org/wiki/Haloti_Ngata
+2026-12-01 19:29:27,407 INFO [152/200] https://es.wikipedia.org/wiki/Paul_McGuinness
+2026-12-01 19:29:28,608 INFO [153/200] https://es.wikipedia.org/wiki/Enrique_Niqu%C3%ADn_Castillo
+2026-12-01 19:29:29,803 INFO [154/200] https://es.wikipedia.org/wiki/Thomas_Noguchi
+2026-12-01 19:29:31,009 INFO [155/200] https://es.wikipedia.org/wiki/Betulio_Gonz%C3%A1lez
+2026-12-01 19:29:31,905 INFO [156/200] https://es.wikipedia.org/wiki/Alfredo_Asensi
+2026-12-01 19:29:33,113 INFO [157/200] https://es.wikipedia.org/wiki/Doug_Gjertsen
+2026-12-01 19:29:34,198 INFO [158/200] https://es.wikipedia.org/wiki/Mike_Love
+2026-12-01 19:29:35,340 INFO [159/200] https://es.wikipedia.org/wiki/Juanjo_Arrojo
+2026-12-01 19:29:36,471 INFO [160/200] https://es.wikipedia.org/wiki/D%C3%ADa_Panamericano_del_M%C3%A9dico
+2026-12-01 19:29:37,644 INFO [161/200] https://es.wikipedia.org/wiki/D%C3%ADa_Internacional_del_Euskera
+2026-12-01 19:29:38,760 INFO [162/200] https://es.wikipedia.org/wiki/D%C3%ADa_Internacional_de_las_Personas_con_Discapacidad
+2026-12-01 19:29:39,782 INFO [163/200] https://es.wikipedia.org/wiki/D%C3%ADa_Internacional_para_la_Abolici%C3%B3n_de_la_Esclavitud
+2026-12-01 19:29:41,312 INFO [164/200] https://es.wikipedia.org/wiki/Laos
+2026-12-01 19:29:42,503 INFO [165/200] https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos
+2026-12-01 19:29:43,160 INFO [166/200] https://es.wikipedia.org/wiki/D%C3%ADa_Mundial_del_Sida
+2026-12-01 19:29:44,632 INFO [167/200] https://es.wikipedia.org/wiki/Rep%C3%BAblica_Centroafricana
+2026-12-01 19:29:45,790 INFO [168/200] https://es.wikipedia.org/wiki/Rumania
+2026-12-01 19:29:46,469 INFO [169/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:Actualidad
+2026-12-01 19:29:48,312 INFO [170/200] https://es.wikipedia.org/wiki/2026
+2026-12-01 19:29:48,772 INFO [171/200] https://es.wikipedia.org/wiki/Categor%C3%ADa:2026
+2026-12-01 19:29:49,950 INFO [172/200] https://es.wikipedia.org/wiki/Plantilla:Portada:Actualidad
+2026-12-01 19:29:51,265 INFO [173/200] https://es.wikipedia.org/wiki/2_de_diciembre
+2026-12-01 19:29:52,249 INFO [174/200] https://es.wikipedia.org/wiki/1826
+2026-12-01 19:29:53,325 INFO [175/200] https://es.wikipedia.org/wiki/Mar%C3%ADa_Soledad_Torres_Acosta
+2026-12-01 19:29:54,774 INFO [176/200] https://es.wikipedia.org/wiki/1926
+2026-12-01 19:29:55,711 INFO [177/200] https://es.wikipedia.org/wiki/Karl_Joseph_Eberth
+2026-12-01 19:29:57,139 INFO [178/200] https://es.wikipedia.org/wiki/1976
+2026-12-01 19:29:57,911 INFO [179/200] https://es.wikipedia.org/wiki/Yevhen_Murayev
+2026-12-01 19:29:59,390 INFO [180/200] https://es.wikipedia.org/wiki/2001
+2026-12-01 19:30:00,171 INFO [181/200] https://es.wikipedia.org/wiki/Asesinato_de_Helena_Jubany
+2026-12-01 19:30:01,225 INFO [182/200] https://es.wikipedia.org/wiki/Emilio_Nava
+2026-12-01 19:30:02,420 INFO [183/200] https://es.wikipedia.org/wiki/1_de_diciembre
+2026-12-01 19:30:03,473 INFO [184/200] https://es.wikipedia.org/wiki/3_de_diciembre
+2026-12-01 19:30:04,389 INFO [185/200] https://es.wikipedia.org/wiki/Plantilla:Efem%C3%A9rides
+2026-12-01 19:30:05,634 INFO [186/200] https://es.wikipedia.org/wiki/Wikipedia:Portal
+2026-12-01 19:30:06,905 INFO [187/200] https://es.wikipedia.org/wiki/Portal:Arte
+2026-12-01 19:30:07,975 INFO [188/200] https://es.wikipedia.org/wiki/Portal:Arquitectura
+2026-12-01 19:30:10,383 INFO [189/200] https://es.wikipedia.org/wiki/Portal:Cine
+2026-12-01 19:30:12,089 INFO [190/200] https://es.wikipedia.org/wiki/Portal:Danza
+2026-12-01 19:30:13,290 INFO [191/200] https://es.wikipedia.org/wiki/Portal:Literatura
+2026-12-01 19:30:14,439 INFO [192/200] https://es.wikipedia.org/wiki/Portal:M%C3%BAsica
+2026-12-01 19:30:16,105 INFO [193/200] https://es.wikipedia.org/wiki/Portal:M%C3%BAsica_cl%C3%A1sica
+2026-12-01 19:30:18,475 INFO [194/200] https://es.wikipedia.org/wiki/Portal:Pintura
+2026-12-01 19:30:20,042 INFO [195/200] https://es.wikipedia.org/wiki/Portal:Teatro
+2026-12-01 19:30:21,286 INFO [196/200] https://es.wikipedia.org/wiki/Portal:Ciencias_humanas_y_sociales
+2026-12-01 19:30:22,350 INFO [197/200] https://es.wikipedia.org/wiki/Portal:Comunicaci%C3%B3n
+2026-12-01 19:30:24,581 INFO [198/200] https://es.wikipedia.org/wiki/Portal:Deporte
+2026-12-01 19:30:26,197 INFO [199/200] https://es.wikipedia.org/wiki/Portal:Derecho
+2026-12-01 19:30:27,354 INFO [200/200] https://es.wikipedia.org/wiki/Portal:Econom%C3%ADa
+2026-12-01 19:30:27,354 INFO Completado: documentos=200, URLs visitadas=241
+2026-12-02 00:38:14,730 INFO [1/280] (computacion) https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:38:15,946 INFO [2/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial
+2026-12-02 00:38:17,393 INFO [3/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_renovable
+2026-12-02 00:38:18,685 INFO [4/280] (medio_ambiente) https://es.wikipedia.org/wiki/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:38:19,483 INFO [5/280] (salud) https://es.wikipedia.org/wiki/Salud_p%C3%BAblica
+2026-12-02 00:38:20,579 INFO [6/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n
+2026-12-02 00:38:21,310 INFO [7/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:Portada
+2026-12-02 00:38:22,541 INFO [8/280] (computacion) https://es.wikipedia.org/wiki/Portal:Comunidad
+2026-12-02 00:38:23,544 INFO [9/280] (computacion) https://es.wikipedia.org/wiki/Portal:Actualidad
+2026-12-02 00:38:24,641 INFO [10/280] (computacion) https://es.wikipedia.org/wiki/Especial:CambiosRecientes
+2026-12-02 00:38:25,849 INFO [11/280] (computacion) https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasNuevas
+2026-12-02 00:38:27,027 INFO [12/280] (computacion) https://es.wikipedia.org/wiki/Christian_Juttner
+2026-12-02 00:38:28,175 INFO [13/280] (computacion) https://es.wikipedia.org/wiki/Ayuda:Contenidos
+2026-12-02 00:38:29,470 INFO [14/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:Informes_de_error
+2026-12-02 00:38:30,822 INFO [15/280] (computacion) https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasEspeciales
+2026-12-02 00:38:31,797 INFO [16/280] (computacion) https://es.wikipedia.org/wiki/Especial:Buscar
+2026-12-02 00:38:31,801 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:38:31,802 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:38:33,724 INFO [17/280] (computacion) https://es.wikipedia.org/wiki/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:38:34,231 INFO [18/280] (computacion) https://es.wikipedia.org/wiki/Discusi%C3%B3n:B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:38:34,239 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit
+2026-12-02 00:38:34,240 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=history
+2026-12-02 00:38:35,650 INFO [19/280] (computacion) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:38:36,553 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n: 404 Client Error: Not Found for url: https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:38:36,555 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&oldid=174095569
+2026-12-02 00:38:36,556 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=info
+2026-12-02 00:38:36,557 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&id=174095569&wpFormIdentifier=titleform
+2026-12-02 00:38:36,557 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FB%25C3%25BAsqueda_y_recuperaci%25C3%25B3n_de_informaci%25C3%25B3n
+2026-12-02 00:38:36,558 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&useparsoid=0
+2026-12-02 00:38:36,559 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:38:36,560 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=show-download-screen
+2026-12-02 00:38:36,560 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Recuperaci%C3%B3n_de_informaci%C3%B3n&redirect=no
+2026-12-02 00:38:39,347 INFO [20/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:VER
+2026-12-02 00:38:40,362 INFO [21/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:FF
+2026-12-02 00:38:41,871 INFO [22/280] (computacion) https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_(memoria)
+2026-12-02 00:38:42,761 INFO [23/280] (computacion) https://es.wikipedia.org/wiki/Metadatos
+2026-12-02 00:38:43,965 INFO [24/280] (computacion) https://es.wikipedia.org/wiki/Base_de_datos
+2026-12-02 00:38:45,357 INFO [25/280] (computacion) https://es.wikipedia.org/wiki/Internet
+2026-12-02 00:38:45,798 INFO [26/280] (computacion) https://es.wikipedia.org/wiki/Intranet
+2026-12-02 00:38:46,966 INFO [27/280] (computacion) https://es.wikipedia.org/wiki/Psicolog%C3%ADa_cognitiva
+2026-12-02 00:38:48,061 INFO [28/280] (computacion) https://es.wikipedia.org/wiki/Dise%C3%B1o_de_la_informaci%C3%B3n?action=edit&redlink=1
+2026-12-02 00:38:49,495 INFO [29/280] (computacion) https://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica
+2026-12-02 00:38:50,463 INFO [30/280] (computacion) https://es.wikipedia.org/wiki/Semi%C3%B3tica
+2026-12-02 00:38:51,560 INFO [31/280] (computacion) https://es.wikipedia.org/wiki/Inform%C3%A1tica
+2026-12-02 00:38:52,745 INFO [32/280] (computacion) https://es.wikipedia.org/wiki/Biblioteconom%C3%ADa
+2026-12-02 00:38:53,901 INFO [33/280] (computacion) https://es.wikipedia.org/wiki/Archiv%C3%ADstica
+2026-12-02 00:38:54,930 INFO [34/280] (computacion) https://es.wikipedia.org/wiki/Documentaci%C3%B3n
+2026-12-02 00:38:56,217 INFO [35/280] (computacion) https://es.wikipedia.org/wiki/Sistemas_de_informaci%C3%B3n
+2026-12-02 00:38:57,397 INFO [36/280] (computacion) https://es.wikipedia.org/wiki/Bibliotec%C3%B3logos
+2026-12-02 00:38:57,433 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=1
+2026-12-02 00:38:58,477 INFO [37/280] (computacion) https://es.wikipedia.org/wiki/Como_podr%C3%ADamos_pensar
+2026-12-02 00:38:59,731 INFO [38/280] (computacion) https://es.wikipedia.org/wiki/Vannevar_Bush
+2026-12-02 00:39:00,694 INFO [39/280] (computacion) https://es.wikipedia.org/wiki/Cranfield
+2026-12-02 00:39:02,140 INFO [40/280] (computacion) https://es.wikipedia.org/wiki/Motor_de_b%C3%BAsqueda
+2026-12-02 00:39:03,239 INFO [41/280] (computacion) https://es.wikipedia.org/wiki/Obsolescencia
+2026-12-02 00:39:04,584 INFO [42/280] (computacion) https://es.wikipedia.org/wiki/Software
+2026-12-02 00:39:05,466 INFO [43/280] (computacion) https://es.wikipedia.org/wiki/Buscador
+2026-12-02 00:39:08,244 INFO [44/280] (computacion) https://es.wikipedia.org/wiki/Google
+2026-12-02 00:39:08,844 INFO [45/280] (computacion) https://es.wikipedia.org/wiki/Google_Desktop_Search
+2026-12-02 00:39:09,986 INFO [46/280] (computacion) https://es.wikipedia.org/wiki/Lycos
+2026-12-02 00:39:11,416 INFO [47/280] (computacion) https://es.wikipedia.org/wiki/Copernic?action=edit&redlink=1
+2026-12-02 00:39:13,976 INFO [48/280] (computacion) https://es.wikipedia.org/wiki/Tabla_de_verdad
+2026-12-02 00:39:14,355 INFO [49/280] (computacion) https://es.wikipedia.org/wiki/Gerard_Salton
+2026-12-02 00:39:15,539 INFO [50/280] (computacion) https://es.wikipedia.org/wiki/W_Bruce_Croft?action=edit&redlink=1
+2026-12-02 00:39:16,808 INFO [51/280] (computacion) https://es.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones
+2026-12-02 00:39:17,960 INFO [52/280] (computacion) https://es.wikipedia.org/wiki/Keith_van_Rijsbergen
+2026-12-02 00:39:17,979 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Inteligencia+artificial
+2026-12-02 00:39:17,981 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Inteligencia+artificial
+2026-12-02 00:39:19,210 INFO [53/280] (tecnologia) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inteligencia_artificial
+2026-12-02 00:39:19,227 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=edit
+2026-12-02 00:39:19,227 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=history
+2026-12-02 00:39:20,575 INFO [54/280] (tecnologia) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Inteligencia_artificial
+2026-12-02 00:39:21,632 INFO [55/280] (tecnologia) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Inteligencia_artificial
+2026-12-02 00:39:21,643 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&oldid=176536750
+2026-12-02 00:39:21,644 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=info
+2026-12-02 00:39:21,644 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Inteligencia_artificial&id=176536750&wpFormIdentifier=titleform
+2026-12-02 00:39:21,645 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FInteligencia_artificial
+2026-12-02 00:39:21,646 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&useparsoid=0
+2026-12-02 00:39:21,646 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Inteligencia+artificial
+2026-12-02 00:39:21,647 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Inteligencia_artificial&action=show-download-screen
+2026-12-02 00:39:22,722 INFO [56/280] (tecnologia) https://es.wikipedia.org/wiki/IA_(desambiguaci%C3%B3n)
+2026-12-02 00:39:24,057 INFO [57/280] (tecnologia) https://es.wikipedia.org/wiki/Dall-e
+2026-12-02 00:39:26,197 INFO [58/280] (tecnologia) https://es.wikipedia.org/wiki/Idioma_euskera
+2026-12-02 00:39:27,125 INFO [59/280] (tecnologia) https://es.wikipedia.org/wiki/Idioma_ingl%C3%A9s
+2026-12-02 00:39:28,074 INFO [60/280] (tecnologia) https://es.wikipedia.org/wiki/Ciencias_de_la_computaci%C3%B3n
+2026-12-02 00:39:28,877 INFO [61/280] (tecnologia) https://es.wikipedia.org/wiki/Campo_de_estudio
+2026-12-02 00:39:30,043 INFO [62/280] (tecnologia) https://es.wikipedia.org/wiki/Cognitivo
+2026-12-02 00:39:31,078 INFO [63/280] (tecnologia) https://es.wikipedia.org/wiki/Intelecto
+2026-12-02 00:39:32,301 INFO [64/280] (tecnologia) https://es.wikipedia.org/wiki/Sistemas_inform%C3%A1ticos
+2026-12-02 00:39:33,702 INFO [65/280] (tecnologia) https://es.wikipedia.org/wiki/Algoritmo
+2026-12-02 00:39:34,424 INFO [66/280] (tecnologia) https://es.wikipedia.org/wiki/M%C3%A1quina
+2026-12-02 00:39:35,824 INFO [67/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_humana
+2026-12-02 00:39:37,822 INFO [68/280] (tecnologia) https://es.wikipedia.org/wiki/Experiencia
+2026-12-02 00:39:38,422 INFO [69/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje
+2026-12-02 00:39:39,465 INFO [70/280] (tecnologia) https://es.wikipedia.org/wiki/Percepci%C3%B3n
+2026-12-02 00:39:40,445 INFO [71/280] (tecnologia) https://es.wikipedia.org/wiki/Reconocimiento_de_voz
+2026-12-02 00:39:41,751 INFO [72/280] (tecnologia) https://es.wikipedia.org/wiki/Ajedrez_por_computadora
+2026-12-02 00:39:43,274 INFO [73/280] (tecnologia) https://es.wikipedia.org/wiki/Demostraci%C3%B3n_matem%C3%A1tica
+2026-12-02 00:39:44,042 INFO [74/280] (tecnologia) https://es.wikipedia.org/wiki/Teorema
+2026-12-02 00:39:45,294 INFO [75/280] (tecnologia) https://es.wikipedia.org/wiki/Poes%C3%ADa
+2026-12-02 00:39:46,255 INFO [76/280] (tecnologia) https://es.wikipedia.org/wiki/Diagn%C3%B3stico_m%C3%A9dico
+2026-12-02 00:39:48,020 INFO [77/280] (tecnologia) https://es.wikipedia.org/wiki/Redes_neuronales_artificiales
+2026-12-02 00:39:48,591 INFO [78/280] (tecnologia) https://es.wikipedia.org/wiki/Circuitos_neuronales
+2026-12-02 00:39:49,906 INFO [79/280] (tecnologia) https://es.wikipedia.org/wiki/Cerebro_humano
+2026-12-02 00:39:51,188 INFO [80/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico
+2026-12-02 00:39:52,191 INFO [81/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_por_refuerzo
+2026-12-02 00:39:53,262 INFO [82/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_profundo
+2026-12-02 00:39:54,439 INFO [83/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_supervisado
+2026-12-02 00:39:55,687 INFO [84/280] (tecnologia) https://es.wikipedia.org/wiki/Campos_de_estudio
+2026-12-02 00:39:56,905 INFO [85/280] (tecnologia) https://es.wikipedia.org/wiki/Robo%C3%A9tica
+2026-12-02 00:39:58,117 INFO [86/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tica_de_las_m%C3%A1quinas
+2026-12-02 00:40:00,796 INFO [87/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tica_en_la_inteligencia_artificial
+2026-12-02 00:40:01,774 INFO [88/280] (tecnologia) https://es.wikipedia.org/wiki/Tecnolog%C3%ADa
+2026-12-02 00:40:02,238 INFO [1/280] (computacion) https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:40:03,086 INFO [89/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tico
+2026-12-02 00:40:03,452 INFO [2/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial
+2026-12-02 00:40:03,667 INFO [90/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_d%C3%A9bil
+2026-12-02 00:40:04,601 INFO [3/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_renovable
+2026-12-02 00:40:04,998 INFO [91/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_general
+2026-12-02 00:40:05,839 INFO [4/280] (medio_ambiente) https://es.wikipedia.org/wiki/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:40:06,051 INFO [92/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_cu%C3%A1ntica
+2026-12-02 00:40:06,726 INFO [5/280] (salud) https://es.wikipedia.org/wiki/Salud_p%C3%BAblica
+2026-12-02 00:40:07,629 INFO [93/280] (tecnologia) https://es.wikipedia.org/wiki/Singularidad_tecnol%C3%B3gica
+2026-12-02 00:40:08,073 INFO [6/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n
+2026-12-02 00:40:08,240 INFO [94/280] (tecnologia) https://es.wikipedia.org/wiki/Basilisco_de_Roko
+2026-12-02 00:40:08,807 INFO [7/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:Portada
+2026-12-02 00:40:09,670 INFO [95/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_en_el_campo_de_la_salud
+2026-12-02 00:40:09,896 INFO [8/280] (computacion) https://es.wikipedia.org/wiki/Portal:Comunidad
+2026-12-02 00:40:10,778 INFO [96/280] (tecnologia) https://es.wikipedia.org/wiki/Asistente_virtual
+2026-12-02 00:40:10,914 INFO [9/280] (computacion) https://es.wikipedia.org/wiki/Portal:Actualidad
+2026-12-02 00:40:11,719 INFO [97/280] (tecnologia) https://es.wikipedia.org/wiki/Amazon_Alexa
+2026-12-02 00:40:12,054 INFO [10/280] (computacion) https://es.wikipedia.org/wiki/Especial:CambiosRecientes
+2026-12-02 00:40:13,067 INFO [98/280] (tecnologia) https://es.wikipedia.org/wiki/Asistente_de_Google
+2026-12-02 00:40:13,097 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Energ%C3%ADa+renovable
+2026-12-02 00:40:13,098 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Energ%C3%ADa+renovable
+2026-12-02 00:40:13,596 INFO [11/280] (computacion) https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasNuevas
+2026-12-02 00:40:14,382 INFO [99/280] (energia) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Energ%C3%ADa_renovable
+2026-12-02 00:40:14,410 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=edit
+2026-12-02 00:40:14,411 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=history
+2026-12-02 00:40:15,023 INFO [12/280] (computacion) https://es.wikipedia.org/wiki/Libyan_Airways
+2026-12-02 00:40:15,411 INFO [100/280] (energia) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Energ%C3%ADa_renovable
+2026-12-02 00:40:15,645 INFO [13/280] (computacion) https://es.wikipedia.org/wiki/Ayuda:Contenidos
+2026-12-02 00:40:16,675 INFO [101/280] (energia) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Energ%C3%ADa_renovable
+2026-12-02 00:40:16,687 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&oldid=176549784
+2026-12-02 00:40:16,688 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=info
+2026-12-02 00:40:16,688 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Energ%C3%ADa_renovable&id=176549784&wpFormIdentifier=titleform
+2026-12-02 00:40:16,689 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FEnerg%25C3%25ADa_renovable
+2026-12-02 00:40:16,689 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&useparsoid=0
+2026-12-02 00:40:16,690 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Energ%C3%ADa+renovable
+2026-12-02 00:40:16,691 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Energ%C3%ADa_renovable&action=show-download-screen
+2026-12-02 00:40:16,798 INFO [14/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:Informes_de_error
+2026-12-02 00:40:17,883 INFO [15/280] (computacion) https://es.wikipedia.org/wiki/Especial:P%C3%A1ginasEspeciales
+2026-12-02 00:40:18,385 INFO [102/280] (energia) https://es.wikipedia.org/wiki/Biocarburante
+2026-12-02 00:40:18,961 INFO [16/280] (computacion) https://es.wikipedia.org/wiki/Especial:Buscar
+2026-12-02 00:40:18,966 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:40:18,968 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:40:19,286 INFO [103/280] (energia) https://es.wikipedia.org/wiki/Biomasa_(energ%C3%ADa)
+2026-12-02 00:40:20,220 INFO [17/280] (computacion) https://es.wikipedia.org/wiki/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:40:20,304 INFO [104/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_geot%C3%A9rmica
+2026-12-02 00:40:21,127 INFO [18/280] (computacion) https://es.wikipedia.org/wiki/Discusi%C3%B3n:B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:40:21,137 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit
+2026-12-02 00:40:21,139 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=history
+2026-12-02 00:40:21,563 INFO [105/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_hidr%C3%A1ulica
+2026-12-02 00:40:22,490 INFO [19/280] (computacion) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:40:23,034 INFO [106/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_solar
+2026-12-02 00:40:23,293 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n: 404 Client Error: Not Found for url: https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n
+2026-12-02 00:40:23,295 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&oldid=174095569
+2026-12-02 00:40:23,296 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=info
+2026-12-02 00:40:23,296 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&id=174095569&wpFormIdentifier=titleform
+2026-12-02 00:40:23,297 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FB%25C3%25BAsqueda_y_recuperaci%25C3%25B3n_de_informaci%25C3%25B3n
+2026-12-02 00:40:23,298 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&useparsoid=0
+2026-12-02 00:40:23,299 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=B%C3%BAsqueda+y+recuperaci%C3%B3n+de+informaci%C3%B3n
+2026-12-02 00:40:23,300 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=show-download-screen
+2026-12-02 00:40:23,300 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Recuperaci%C3%B3n_de_informaci%C3%B3n&redirect=no
+2026-12-02 00:40:23,739 INFO [107/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_mareomotriz
+2026-12-02 00:40:24,912 INFO [108/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_undimotriz
+2026-12-02 00:40:25,955 INFO [20/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:VER
+2026-12-02 00:40:26,803 INFO [109/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_e%C3%B3lica
+2026-12-02 00:40:27,038 INFO [21/280] (computacion) https://es.wikipedia.org/wiki/Wikipedia:FF
+2026-12-02 00:40:27,406 INFO [110/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_sostenible
+2026-12-02 00:40:28,524 INFO [22/280] (computacion) https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_(memoria)
+2026-12-02 00:40:28,663 INFO [111/280] (energia) https://es.wikipedia.org/wiki/Combustible_neutro_en_carbono
+2026-12-02 00:40:29,306 INFO [23/280] (computacion) https://es.wikipedia.org/wiki/Metadatos
+2026-12-02 00:40:30,001 INFO [112/280] (energia) https://es.wikipedia.org/wiki/Abandono_de_los_combustibles_f%C3%B3siles
+2026-12-02 00:40:30,446 INFO [24/280] (computacion) https://es.wikipedia.org/wiki/Base_de_datos
+2026-12-02 00:40:30,847 INFO [113/280] (energia) https://es.wikipedia.org/wiki/Conservaci%C3%B3n_energ%C3%A9tica
+2026-12-02 00:40:31,851 INFO [114/280] (energia) https://es.wikipedia.org/wiki/Cogeneraci%C3%B3n
+2026-12-02 00:40:31,890 INFO [25/280] (computacion) https://es.wikipedia.org/wiki/Internet
+2026-12-02 00:40:32,297 INFO [26/280] (computacion) https://es.wikipedia.org/wiki/Intranet
+2026-12-02 00:40:33,498 INFO [115/280] (energia) https://es.wikipedia.org/wiki/Eficiencia_energ%C3%A9tica
+2026-12-02 00:40:33,513 INFO [27/280] (computacion) https://es.wikipedia.org/wiki/Psicolog%C3%ADa_cognitiva
+2026-12-02 00:40:34,206 INFO [116/280] (energia) https://es.wikipedia.org/wiki/Almacenamiento_de_energ%C3%ADa
+2026-12-02 00:40:34,581 INFO [28/280] (computacion) https://es.wikipedia.org/wiki/Dise%C3%B1o_de_la_informaci%C3%B3n?action=edit&redlink=1
+2026-12-02 00:40:35,254 INFO [117/280] (energia) https://es.wikipedia.org/wiki/Edificio_verde
+2026-12-02 00:40:36,062 INFO [29/280] (computacion) https://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica
+2026-12-02 00:40:36,451 INFO [118/280] (energia) https://es.wikipedia.org/wiki/Bomba_de_calor_geot%C3%A9rmica
+2026-12-02 00:40:37,004 INFO [30/280] (computacion) https://es.wikipedia.org/wiki/Semi%C3%B3tica
+2026-12-02 00:40:37,529 INFO [119/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_baja_en_carbono
+2026-12-02 00:40:38,005 INFO [31/280] (computacion) https://es.wikipedia.org/wiki/Inform%C3%A1tica
+2026-12-02 00:40:38,707 INFO [120/280] (energia) https://es.wikipedia.org/wiki/Microgeneraci%C3%B3n
+2026-12-02 00:40:39,066 INFO [32/280] (computacion) https://es.wikipedia.org/wiki/Biblioteconom%C3%ADa
+2026-12-02 00:40:40,109 INFO [33/280] (computacion) https://es.wikipedia.org/wiki/Archiv%C3%ADstica
+2026-12-02 00:40:40,157 INFO [121/280] (energia) https://es.wikipedia.org/wiki/Casa_pasiva
+2026-12-02 00:40:40,901 INFO [34/280] (computacion) https://es.wikipedia.org/wiki/Documentaci%C3%B3n
+2026-12-02 00:40:41,083 INFO [122/280] (energia) https://es.wikipedia.org/wiki/Biocombustible
+2026-12-02 00:40:41,984 INFO [35/280] (computacion) https://es.wikipedia.org/wiki/Sistemas_de_informaci%C3%B3n
+2026-12-02 00:40:42,332 INFO [123/280] (energia) https://es.wikipedia.org/wiki/Hidroelectricidad
+2026-12-02 00:40:43,052 INFO [36/280] (computacion) https://es.wikipedia.org/wiki/Bibliotec%C3%B3logos
+2026-12-02 00:40:43,056 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n&action=edit&section=1
+2026-12-02 00:40:43,416 INFO [124/280] (energia) https://es.wikipedia.org/wiki/Transporte_sostenible
+2026-12-02 00:40:44,081 INFO [37/280] (computacion) https://es.wikipedia.org/wiki/Como_podr%C3%ADamos_pensar
+2026-12-02 00:40:44,504 INFO [125/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_el%C3%A9ctrico
+2026-12-02 00:40:45,159 INFO [38/280] (computacion) https://es.wikipedia.org/wiki/Vannevar_Bush
+2026-12-02 00:40:45,630 INFO [126/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_verde
+2026-12-02 00:40:46,195 INFO [39/280] (computacion) https://es.wikipedia.org/wiki/Cranfield
+2026-12-02 00:40:46,893 INFO [127/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_h%C3%ADbrido
+2026-12-02 00:40:47,306 INFO [40/280] (computacion) https://es.wikipedia.org/wiki/Motor_de_b%C3%BAsqueda
+2026-12-02 00:40:47,924 INFO [128/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa
+2026-12-02 00:40:48,336 INFO [41/280] (computacion) https://es.wikipedia.org/wiki/Obsolescencia
+2026-12-02 00:40:49,189 INFO [129/280] (energia) https://es.wikipedia.org/wiki/Transici%C3%B3n_energ%C3%A9tica
+2026-12-02 00:40:49,459 INFO [42/280] (computacion) https://es.wikipedia.org/wiki/Software
+2026-12-02 00:40:50,356 INFO [130/280] (energia) https://es.wikipedia.org/wiki/Cambio_clim%C3%A1tico
+2026-12-02 00:40:50,491 INFO [43/280] (computacion) https://es.wikipedia.org/wiki/Buscador
+2026-12-02 00:40:51,459 INFO [131/280] (energia) https://es.wikipedia.org/wiki/Petr%C3%B3leo
+2026-12-02 00:40:51,757 INFO [44/280] (computacion) https://es.wikipedia.org/wiki/Google
+2026-12-02 00:40:52,525 INFO [132/280] (energia) https://es.wikipedia.org/wiki/Gas_natural
+2026-12-02 00:40:52,577 INFO [45/280] (computacion) https://es.wikipedia.org/wiki/Google_Desktop_Search
+2026-12-02 00:40:53,591 INFO [133/280] (energia) https://es.wikipedia.org/wiki/Carb%C3%B3n
+2026-12-02 00:40:53,630 INFO [46/280] (computacion) https://es.wikipedia.org/wiki/Lycos
+2026-12-02 00:40:54,801 INFO [134/280] (energia) https://es.wikipedia.org/wiki/Contaminaci%C3%B3n
+2026-12-02 00:40:54,824 INFO [47/280] (computacion) https://es.wikipedia.org/wiki/Copernic?action=edit&redlink=1
+2026-12-02 00:40:55,770 INFO [135/280] (energia) https://es.wikipedia.org/wiki/Gas_de_efecto_invernadero
+2026-12-02 00:40:55,967 INFO [48/280] (computacion) https://es.wikipedia.org/wiki/Tabla_de_verdad
+2026-12-02 00:40:56,922 INFO [136/280] (energia) https://es.wikipedia.org/wiki/Combusti%C3%B3n
+2026-12-02 00:40:56,942 INFO [49/280] (computacion) https://es.wikipedia.org/wiki/Gerard_Salton
+2026-12-02 00:40:58,168 INFO [137/280] (energia) https://es.wikipedia.org/wiki/Combustible_f%C3%B3sil
+2026-12-02 00:40:58,177 INFO [50/280] (computacion) https://es.wikipedia.org/wiki/W_Bruce_Croft?action=edit&redlink=1
+2026-12-02 00:40:59,251 INFO [51/280] (computacion) https://es.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones
+2026-12-02 00:40:59,284 INFO [138/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_nuclear
+2026-12-02 00:41:00,301 INFO [52/280] (computacion) https://es.wikipedia.org/wiki/Keith_van_Rijsbergen
+2026-12-02 00:41:00,303 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Inteligencia+artificial
+2026-12-02 00:41:00,303 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Inteligencia+artificial
+2026-12-02 00:41:00,428 INFO [139/280] (energia) https://es.wikipedia.org/wiki/Anexo:Pa%C3%ADses_por_producci%C3%B3n_de_electricidad_a_partir_de_fuentes_renovables
+2026-12-02 00:41:01,379 INFO [53/280] (tecnologia) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inteligencia_artificial
+2026-12-02 00:41:01,382 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=edit
+2026-12-02 00:41:01,382 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=history
+2026-12-02 00:41:01,559 INFO [140/280] (energia) https://es.wikipedia.org/wiki/Subsidios_a_los_combustibles_f%C3%B3siles
+2026-12-02 00:41:02,653 INFO [54/280] (tecnologia) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Inteligencia_artificial
+2026-12-02 00:41:02,660 INFO [141/280] (energia) https://es.wikipedia.org/wiki/Agencia_Internacional_de_la_Energ%C3%ADa
+2026-12-02 00:41:03,694 INFO [55/280] (tecnologia) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Inteligencia_artificial
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&oldid=176536750
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&action=info
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Inteligencia_artificial&id=176536750&wpFormIdentifier=titleform
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FInteligencia_artificial
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Inteligencia_artificial&useparsoid=0
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Inteligencia+artificial
+2026-12-02 00:41:03,696 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Inteligencia_artificial&action=show-download-screen
+2026-12-02 00:41:03,870 INFO [142/280] (energia) https://es.wikipedia.org/wiki/Neutralidad_de_carbono
+2026-12-02 00:41:04,743 INFO [56/280] (tecnologia) https://es.wikipedia.org/wiki/IA_(desambiguaci%C3%B3n)
+2026-12-02 00:41:05,046 INFO [143/280] (energia) https://es.wikipedia.org/wiki/Emisiones
+2026-12-02 00:41:05,048 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=edit&section=1
+2026-12-02 00:41:05,844 INFO [57/280] (tecnologia) https://es.wikipedia.org/wiki/Dall-e
+2026-12-02 00:41:06,219 INFO [144/280] (energia) https://es.wikipedia.org/wiki/Agencia_Internacional_de_las_Energ%C3%ADas_Renovables
+2026-12-02 00:41:06,223 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:41:06,223 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:41:07,040 INFO [58/280] (tecnologia) https://es.wikipedia.org/wiki/Idioma_euskera
+2026-12-02 00:41:07,408 INFO [145/280] (medio_ambiente) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:41:07,409 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=edit
+2026-12-02 00:41:07,409 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=history
+2026-12-02 00:41:08,015 INFO [59/280] (tecnologia) https://es.wikipedia.org/wiki/Idioma_ingl%C3%A9s
+2026-12-02 00:41:08,552 INFO [146/280] (medio_ambiente) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:41:09,078 INFO [60/280] (tecnologia) https://es.wikipedia.org/wiki/Ciencias_de_la_computaci%C3%B3n
+2026-12-02 00:41:09,795 INFO [147/280] (medio_ambiente) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&oldid=176025771
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=info
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Contaminaci%C3%B3n_atmosf%C3%A9rica&id=176025771&wpFormIdentifier=titleform
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FContaminaci%25C3%25B3n_atmosf%25C3%25A9rica
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&useparsoid=0
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:41:09,796 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=show-download-screen
+2026-12-02 00:41:10,058 INFO [61/280] (tecnologia) https://es.wikipedia.org/wiki/Campo_de_estudio
+2026-12-02 00:41:10,963 INFO [148/280] (medio_ambiente) https://es.wikipedia.org/wiki/Nuevo_M%C3%A9xico
+2026-12-02 00:41:11,131 INFO [62/280] (tecnologia) https://es.wikipedia.org/wiki/Cognitivo
+2026-12-02 00:41:12,028 INFO [149/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_azufre
+2026-12-02 00:41:12,176 INFO [63/280] (tecnologia) https://es.wikipedia.org/wiki/Intelecto
+2026-12-02 00:41:13,227 INFO [64/280] (tecnologia) https://es.wikipedia.org/wiki/Sistemas_inform%C3%A1ticos
+2026-12-02 00:41:13,298 WARNING No se pudo procesar https://es.wikipedia.org/wiki/China: HTML demasiado grande
+2026-12-02 00:41:14,345 INFO [65/280] (tecnologia) https://es.wikipedia.org/wiki/Algoritmo
+2026-12-02 00:41:14,849 INFO [150/280] (medio_ambiente) https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Mundial_de_la_Salud
+2026-12-02 00:41:15,350 INFO [66/280] (tecnologia) https://es.wikipedia.org/wiki/M%C3%A1quina
+2026-12-02 00:41:15,753 INFO [151/280] (medio_ambiente) https://es.wikipedia.org/wiki/Anexo:Agentes_del_Grupo_1_de_IARC_-_Cancer%C3%ADgenos_para_humanos
+2026-12-02 00:41:16,452 INFO [67/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_humana
+2026-12-02 00:41:16,921 INFO [152/280] (medio_ambiente) https://es.wikipedia.org/wiki/Contaminante
+2026-12-02 00:41:17,589 INFO [68/280] (tecnologia) https://es.wikipedia.org/wiki/Experiencia
+2026-12-02 00:41:17,990 INFO [153/280] (medio_ambiente) https://es.wikipedia.org/wiki/Aire
+2026-12-02 00:41:18,562 INFO [69/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje
+2026-12-02 00:41:19,253 INFO [154/280] (medio_ambiente) https://es.wikipedia.org/wiki/Materia
+2026-12-02 00:41:19,618 INFO [70/280] (tecnologia) https://es.wikipedia.org/wiki/Percepci%C3%B3n
+2026-12-02 00:41:20,174 INFO [155/280] (medio_ambiente) https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Industrial
+2026-12-02 00:41:20,647 INFO [71/280] (tecnologia) https://es.wikipedia.org/wiki/Reconocimiento_de_voz
+2026-12-02 00:41:21,162 INFO [156/280] (medio_ambiente) https://es.wikipedia.org/wiki/Combustible
+2026-12-02 00:41:21,734 INFO [72/280] (tecnologia) https://es.wikipedia.org/wiki/Ajedrez_por_computadora
+2026-12-02 00:41:22,252 INFO [157/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_carbono
+2026-12-02 00:41:22,831 INFO [73/280] (tecnologia) https://es.wikipedia.org/wiki/Demostraci%C3%B3n_matem%C3%A1tica
+2026-12-02 00:41:23,338 INFO [158/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%93xido_de_azufre
+2026-12-02 00:41:23,841 INFO [74/280] (tecnologia) https://es.wikipedia.org/wiki/Teorema
+2026-12-02 00:41:24,492 INFO [159/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%93xidos_de_nitr%C3%B3geno
+2026-12-02 00:41:24,920 INFO [75/280] (tecnologia) https://es.wikipedia.org/wiki/Poes%C3%ADa
+2026-12-02 00:41:25,574 INFO [160/280] (medio_ambiente) https://es.wikipedia.org/wiki/Lluvia_%C3%A1cida
+2026-12-02 00:41:25,946 INFO [76/280] (tecnologia) https://es.wikipedia.org/wiki/Diagn%C3%B3stico_m%C3%A9dico
+2026-12-02 00:41:26,925 INFO [161/280] (medio_ambiente) https://es.wikipedia.org/wiki/Calentamiento_global
+2026-12-02 00:41:27,082 INFO [77/280] (tecnologia) https://es.wikipedia.org/wiki/Redes_neuronales_artificiales
+2026-12-02 00:41:27,713 INFO [162/280] (medio_ambiente) https://es.wikipedia.org/wiki/Industria
+2026-12-02 00:41:28,063 INFO [78/280] (tecnologia) https://es.wikipedia.org/wiki/Circuitos_neuronales
+2026-12-02 00:41:28,760 INFO [163/280] (medio_ambiente) https://es.wikipedia.org/wiki/Motor_de_combusti%C3%B3n_interna
+2026-12-02 00:41:29,170 INFO [79/280] (tecnologia) https://es.wikipedia.org/wiki/Cerebro_humano
+2026-12-02 00:41:29,973 INFO [164/280] (medio_ambiente) https://es.wikipedia.org/wiki/Veh%C3%ADculo
+2026-12-02 00:41:30,221 INFO [80/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico
+2026-12-02 00:41:31,030 INFO [165/280] (medio_ambiente) https://es.wikipedia.org/wiki/Mon%C3%B3xido_de_carbono
+2026-12-02 00:41:31,264 INFO [81/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_por_refuerzo
+2026-12-02 00:41:32,197 INFO [166/280] (medio_ambiente) https://es.wikipedia.org/wiki/Fotoqu%C3%ADmica
+2026-12-02 00:41:32,306 INFO [82/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_profundo
+2026-12-02 00:41:33,358 INFO [83/280] (tecnologia) https://es.wikipedia.org/wiki/Aprendizaje_supervisado
+2026-12-02 00:41:33,388 INFO [167/280] (medio_ambiente) https://es.wikipedia.org/wiki/Ozono
+2026-12-02 00:41:34,417 INFO [84/280] (tecnologia) https://es.wikipedia.org/wiki/Campos_de_estudio
+2026-12-02 00:41:34,577 INFO [168/280] (medio_ambiente) https://es.wikipedia.org/wiki/Esmog
+2026-12-02 00:41:35,490 INFO [85/280] (tecnologia) https://es.wikipedia.org/wiki/Robo%C3%A9tica
+2026-12-02 00:41:35,667 INFO [169/280] (medio_ambiente) https://es.wikipedia.org/wiki/Hidrocarburo
+2026-12-02 00:41:36,537 INFO [86/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tica_de_las_m%C3%A1quinas
+2026-12-02 00:41:36,841 INFO [170/280] (medio_ambiente) https://es.wikipedia.org/wiki/Material_particulado
+2026-12-02 00:41:37,828 INFO [87/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tica_en_la_inteligencia_artificial
+2026-12-02 00:41:37,917 INFO [171/280] (medio_ambiente) https://es.wikipedia.org/wiki/Micr%C3%B3metro_(unidad_de_longitud)
+2026-12-02 00:41:38,696 INFO [88/280] (tecnologia) https://es.wikipedia.org/wiki/Tecnolog%C3%ADa
+2026-12-02 00:41:39,199 INFO [172/280] (medio_ambiente) https://es.wikipedia.org/wiki/Atm%C3%B3sfera
+2026-12-02 00:41:39,805 INFO [89/280] (tecnologia) https://es.wikipedia.org/wiki/%C3%89tico
+2026-12-02 00:41:40,379 INFO [173/280] (medio_ambiente) https://es.wikipedia.org/wiki/Atm%C3%B3sfera_terrestre
+2026-12-02 00:41:40,755 INFO [90/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_d%C3%A9bil
+2026-12-02 00:41:41,491 INFO [174/280] (medio_ambiente) https://es.wikipedia.org/wiki/Part%C3%ADculas_en_suspensi%C3%B3n
+2026-12-02 00:41:41,845 INFO [91/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_general
+2026-12-02 00:41:42,564 INFO [175/280] (medio_ambiente) https://es.wikipedia.org/wiki/Receptor_celular
+2026-12-02 00:41:42,880 INFO [92/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_cu%C3%A1ntica
+2026-12-02 00:41:43,617 INFO [176/280] (medio_ambiente) https://es.wikipedia.org/wiki/Epitelio
+2026-12-02 00:41:44,014 INFO [93/280] (tecnologia) https://es.wikipedia.org/wiki/Singularidad_tecnol%C3%B3gica
+2026-12-02 00:41:44,701 INFO [177/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_nitr%C3%B3geno
+2026-12-02 00:41:44,996 INFO [94/280] (tecnologia) https://es.wikipedia.org/wiki/Basilisco_de_Roko
+2026-12-02 00:41:45,844 INFO [178/280] (medio_ambiente) https://es.wikipedia.org/wiki/PM2.5
+2026-12-02 00:41:46,087 INFO [95/280] (tecnologia) https://es.wikipedia.org/wiki/Inteligencia_artificial_en_el_campo_de_la_salud
+2026-12-02 00:41:46,989 INFO [179/280] (medio_ambiente) https://es.wikipedia.org/wiki/Factor_de_riesgo
+2026-12-02 00:41:47,142 INFO [96/280] (tecnologia) https://es.wikipedia.org/wiki/Asistente_virtual
+2026-12-02 00:41:48,131 INFO [180/280] (medio_ambiente) https://es.wikipedia.org/wiki/Enfermedades_card%C3%ADacas
+2026-12-02 00:41:48,179 INFO [97/280] (tecnologia) https://es.wikipedia.org/wiki/Amazon_Alexa
+2026-12-02 00:41:49,251 INFO [98/280] (tecnologia) https://es.wikipedia.org/wiki/Asistente_de_Google
+2026-12-02 00:41:49,254 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Energ%C3%ADa+renovable
+2026-12-02 00:41:49,254 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Energ%C3%ADa+renovable
+2026-12-02 00:41:49,378 INFO [181/280] (medio_ambiente) https://es.wikipedia.org/wiki/EPOC
+2026-12-02 00:41:50,307 INFO [99/280] (energia) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Energ%C3%ADa_renovable
+2026-12-02 00:41:50,310 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=edit
+2026-12-02 00:41:50,310 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=history
+2026-12-02 00:41:50,541 INFO [182/280] (medio_ambiente) https://es.wikipedia.org/wiki/Accidentes_cerebrovasculares
+2026-12-02 00:41:51,460 INFO [100/280] (energia) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Energ%C3%ADa_renovable
+2026-12-02 00:41:51,771 INFO [183/280] (medio_ambiente) https://es.wikipedia.org/wiki/C%C3%A1ncer_de_pulm%C3%B3n
+2026-12-02 00:41:52,516 INFO [101/280] (energia) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Energ%C3%ADa_renovable
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&oldid=176549784
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=info
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Energ%C3%ADa_renovable&id=176549784&wpFormIdentifier=titleform
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FEnerg%25C3%25ADa_renovable
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&useparsoid=0
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Energ%C3%ADa+renovable
+2026-12-02 00:41:52,518 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Energ%C3%ADa_renovable&action=show-download-screen
+2026-12-02 00:41:52,785 INFO [184/280] (medio_ambiente) https://es.wikipedia.org/wiki/Blacksmith_institute
+2026-12-02 00:41:52,787 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=edit&section=1
+2026-12-02 00:41:53,633 INFO [102/280] (energia) https://es.wikipedia.org/wiki/Biocarburante
+2026-12-02 00:41:53,857 INFO [185/280] (medio_ambiente) https://es.wikipedia.org/wiki/Vegetaci%C3%B3n
+2026-12-02 00:41:54,658 INFO [103/280] (energia) https://es.wikipedia.org/wiki/Biomasa_(energ%C3%ADa)
+2026-12-02 00:41:55,095 INFO [186/280] (medio_ambiente) https://es.wikipedia.org/wiki/Pulmones
+2026-12-02 00:41:55,719 INFO [104/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_geot%C3%A9rmica
+2026-12-02 00:41:56,254 INFO [187/280] (medio_ambiente) https://es.wikipedia.org/wiki/Proceso_qu%C3%ADmico
+2026-12-02 00:41:56,795 INFO [105/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_hidr%C3%A1ulica
+2026-12-02 00:41:57,373 INFO [188/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%81cido_sulf%C3%BArico
+2026-12-02 00:41:57,892 INFO [106/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_solar
+2026-12-02 00:41:58,592 INFO [189/280] (medio_ambiente) https://es.wikipedia.org/wiki/Oxidaci%C3%B3n
+2026-12-02 00:41:58,897 INFO [107/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_mareomotriz
+2026-12-02 00:41:59,793 INFO [190/280] (medio_ambiente) https://es.wikipedia.org/wiki/Ox%C3%ADgeno
+2026-12-02 00:41:59,814 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Salud+p%C3%BAblica
+2026-12-02 00:41:59,815 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Salud+p%C3%BAblica
+2026-12-02 00:41:59,955 INFO [108/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_undimotriz
+2026-12-02 00:42:00,799 INFO [191/280] (salud) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Salud_p%C3%BAblica
+2026-12-02 00:42:00,800 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit
+2026-12-02 00:42:00,800 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=history
+2026-12-02 00:42:01,111 INFO [109/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_e%C3%B3lica
+2026-12-02 00:42:01,979 INFO [192/280] (salud) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Salud_p%C3%BAblica
+2026-12-02 00:42:02,087 INFO [110/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_sostenible
+2026-12-02 00:42:03,162 INFO [111/280] (energia) https://es.wikipedia.org/wiki/Combustible_neutro_en_carbono
+2026-12-02 00:42:03,177 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Salud_p%C3%BAblica: 404 Client Error: Not Found for url: https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Salud_p%C3%BAblica
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&oldid=175203063
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=info
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Salud_p%C3%BAblica&id=175203063&wpFormIdentifier=titleform
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FSalud_p%25C3%25BAblica
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&useparsoid=0
+2026-12-02 00:42:03,177 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Salud+p%C3%BAblica
+2026-12-02 00:42:03,178 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Salud_p%C3%BAblica&action=show-download-screen
+2026-12-02 00:42:04,278 INFO [112/280] (energia) https://es.wikipedia.org/wiki/Abandono_de_los_combustibles_f%C3%B3siles
+2026-12-02 00:42:04,760 INFO [193/280] (salud) https://es.wikipedia.org/wiki/Administraciones_p%C3%BAblicas
+2026-12-02 00:42:05,250 INFO [113/280] (energia) https://es.wikipedia.org/wiki/Conservaci%C3%B3n_energ%C3%A9tica
+2026-12-02 00:42:05,821 INFO [194/280] (salud) https://es.wikipedia.org/wiki/Sociedad
+2026-12-02 00:42:06,292 INFO [114/280] (energia) https://es.wikipedia.org/wiki/Cogeneraci%C3%B3n
+2026-12-02 00:42:06,923 INFO [195/280] (salud) https://es.wikipedia.org/wiki/Enfermedad
+2026-12-02 00:42:07,411 INFO [115/280] (energia) https://es.wikipedia.org/wiki/Eficiencia_energ%C3%A9tica
+2026-12-02 00:42:08,089 INFO [196/280] (salud) https://es.wikipedia.org/wiki/Salud
+2026-12-02 00:42:08,095 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit&section=1
+2026-12-02 00:42:08,418 INFO [116/280] (energia) https://es.wikipedia.org/wiki/Almacenamiento_de_energ%C3%ADa
+2026-12-02 00:42:09,323 INFO [197/280] (salud) https://es.wikipedia.org/wiki/Antiguo_Egipto
+2026-12-02 00:42:09,475 INFO [117/280] (energia) https://es.wikipedia.org/wiki/Edificio_verde
+2026-12-02 00:42:10,334 INFO [198/280] (salud) https://es.wikipedia.org/wiki/Her%C3%B3doto
+2026-12-02 00:42:10,525 INFO [118/280] (energia) https://es.wikipedia.org/wiki/Bomba_de_calor_geot%C3%A9rmica
+2026-12-02 00:42:11,571 INFO [119/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_baja_en_carbono
+2026-12-02 00:42:11,618 INFO [199/280] (salud) https://es.wikipedia.org/wiki/India
+2026-12-02 00:42:12,497 INFO [200/280] (salud) https://es.wikipedia.org/wiki/Charaka
+2026-12-02 00:42:12,643 INFO [120/280] (energia) https://es.wikipedia.org/wiki/Microgeneraci%C3%B3n
+2026-12-02 00:42:13,663 INFO [201/280] (salud) https://es.wikipedia.org/wiki/Shusruta?action=edit&redlink=1
+2026-12-02 00:42:13,724 INFO [121/280] (energia) https://es.wikipedia.org/wiki/Casa_pasiva
+2026-12-02 00:42:14,828 INFO [122/280] (energia) https://es.wikipedia.org/wiki/Biocombustible
+2026-12-02 00:42:14,869 INFO [202/280] (salud) https://es.wikipedia.org/wiki/Ayurveda
+2026-12-02 00:42:15,914 INFO [123/280] (energia) https://es.wikipedia.org/wiki/Hidroelectricidad
+2026-12-02 00:42:15,922 INFO [203/280] (salud) https://es.wikipedia.org/wiki/Cirug%C3%ADa
+2026-12-02 00:42:16,901 INFO [124/280] (energia) https://es.wikipedia.org/wiki/Transporte_sostenible
+2026-12-02 00:42:17,057 INFO [204/280] (salud) https://es.wikipedia.org/wiki/Alimentaci%C3%B3n
+2026-12-02 00:42:17,974 INFO [125/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_el%C3%A9ctrico
+2026-12-02 00:42:18,133 INFO [205/280] (salud) https://es.wikipedia.org/wiki/Sexualidad
+2026-12-02 00:42:19,007 INFO [126/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_verde
+2026-12-02 00:42:19,237 INFO [206/280] (salud) https://es.wikipedia.org/wiki/Hebreos
+2026-12-02 00:42:20,140 INFO [127/280] (energia) https://es.wikipedia.org/wiki/Veh%C3%ADculo_h%C3%ADbrido
+2026-12-02 00:42:20,320 INFO [207/280] (salud) https://es.wikipedia.org/wiki/Lev%C3%ADtico
+2026-12-02 00:42:21,172 INFO [128/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa
+2026-12-02 00:42:21,812 INFO [208/280] (salud) https://es.wikipedia.org/wiki/Grecia
+2026-12-02 00:42:22,292 INFO [129/280] (energia) https://es.wikipedia.org/wiki/Transici%C3%B3n_energ%C3%A9tica
+2026-12-02 00:42:22,697 INFO [209/280] (salud) https://es.wikipedia.org/wiki/Ejercicio_f%C3%ADsico
+2026-12-02 00:42:23,445 INFO [130/280] (energia) https://es.wikipedia.org/wiki/Cambio_clim%C3%A1tico
+2026-12-02 00:42:23,843 INFO [210/280] (salud) https://es.wikipedia.org/wiki/Dieta
+2026-12-02 00:42:24,437 INFO [131/280] (energia) https://es.wikipedia.org/wiki/Petr%C3%B3leo
+2026-12-02 00:42:25,201 INFO [211/280] (salud) https://es.wikipedia.org/wiki/Imperio_romano
+2026-12-02 00:42:25,393 INFO [132/280] (energia) https://es.wikipedia.org/wiki/Gas_natural
+2026-12-02 00:42:25,922 INFO [212/280] (salud) https://es.wikipedia.org/wiki/Ingenier%C3%ADa_sanitaria
+2026-12-02 00:42:26,460 INFO [133/280] (energia) https://es.wikipedia.org/wiki/Carb%C3%B3n
+2026-12-02 00:42:27,046 INFO [213/280] (salud) https://es.wikipedia.org/wiki/Mesoam%C3%A9rica
+2026-12-02 00:42:27,650 INFO [134/280] (energia) https://es.wikipedia.org/wiki/Contaminaci%C3%B3n
+2026-12-02 00:42:28,190 INFO [214/280] (salud) https://es.wikipedia.org/wiki/Azteca
+2026-12-02 00:42:28,597 INFO [135/280] (energia) https://es.wikipedia.org/wiki/Gas_de_efecto_invernadero
+2026-12-02 00:42:29,368 INFO [215/280] (salud) https://es.wikipedia.org/wiki/Edad_Media
+2026-12-02 00:42:29,620 INFO [136/280] (energia) https://es.wikipedia.org/wiki/Combusti%C3%B3n
+2026-12-02 00:42:30,324 INFO [216/280] (salud) https://es.wikipedia.org/wiki/Peste_bub%C3%B3nica
+2026-12-02 00:42:30,699 INFO [137/280] (energia) https://es.wikipedia.org/wiki/Combustible_f%C3%B3sil
+2026-12-02 00:42:31,384 INFO [217/280] (salud) https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_Venecia
+2026-12-02 00:42:31,811 INFO [138/280] (energia) https://es.wikipedia.org/wiki/Energ%C3%ADa_nuclear
+2026-12-02 00:42:32,487 INFO [218/280] (salud) https://es.wikipedia.org/wiki/Epidemia
+2026-12-02 00:42:32,857 INFO [139/280] (energia) https://es.wikipedia.org/wiki/Anexo:Pa%C3%ADses_por_producci%C3%B3n_de_electricidad_a_partir_de_fuentes_renovables
+2026-12-02 00:42:33,636 INFO [219/280] (salud) https://es.wikipedia.org/wiki/Acta_de_F%C3%A1bricas
+2026-12-02 00:42:33,907 INFO [140/280] (energia) https://es.wikipedia.org/wiki/Subsidios_a_los_combustibles_f%C3%B3siles
+2026-12-02 00:42:34,805 INFO [220/280] (salud) https://es.wikipedia.org/wiki/Edwin_Chadwick
+2026-12-02 00:42:34,901 INFO [141/280] (energia) https://es.wikipedia.org/wiki/Agencia_Internacional_de_la_Energ%C3%ADa
+2026-12-02 00:42:36,000 INFO [221/280] (salud) https://es.wikipedia.org/wiki/Enfermedad_infecciosa
+2026-12-02 00:42:36,020 INFO [142/280] (energia) https://es.wikipedia.org/wiki/Neutralidad_de_carbono
+2026-12-02 00:42:37,002 INFO [143/280] (energia) https://es.wikipedia.org/wiki/Emisiones
+2026-12-02 00:42:37,004 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Energ%C3%ADa_renovable&action=edit&section=1
+2026-12-02 00:42:37,068 INFO [222/280] (salud) https://es.wikipedia.org/wiki/Rudolf_Virchow
+2026-12-02 00:42:38,082 INFO [144/280] (energia) https://es.wikipedia.org/wiki/Agencia_Internacional_de_las_Energ%C3%ADas_Renovables
+2026-12-02 00:42:38,086 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:42:38,086 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:42:38,207 INFO [223/280] (salud) https://es.wikipedia.org/wiki/Microorganismo
+2026-12-02 00:42:38,212 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit&section=2
+2026-12-02 00:42:39,119 INFO [145/280] (medio_ambiente) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:42:39,121 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=edit
+2026-12-02 00:42:39,121 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=history
+2026-12-02 00:42:39,538 INFO [224/280] (salud) https://es.wikipedia.org/wiki/Canad%C3%A1
+2026-12-02 00:42:40,274 INFO [146/280] (medio_ambiente) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:42:40,437 INFO [225/280] (salud) https://es.wikipedia.org/wiki/Estilo_de_vida
+2026-12-02 00:42:41,327 INFO [147/280] (medio_ambiente) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Contaminaci%C3%B3n_atmosf%C3%A9rica
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&oldid=176025771
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=info
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Contaminaci%C3%B3n_atmosf%C3%A9rica&id=176025771&wpFormIdentifier=titleform
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FContaminaci%25C3%25B3n_atmosf%25C3%25A9rica
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&useparsoid=0
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Contaminaci%C3%B3n+atmosf%C3%A9rica
+2026-12-02 00:42:41,328 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=show-download-screen
+2026-12-02 00:42:41,584 INFO [226/280] (salud) https://es.wikipedia.org/wiki/Prevenci%C3%B3n_primaria
+2026-12-02 00:42:42,512 INFO [148/280] (medio_ambiente) https://es.wikipedia.org/wiki/Nuevo_M%C3%A9xico
+2026-12-02 00:42:42,756 INFO [227/280] (salud) https://es.wikipedia.org/wiki/Herencia_gen%C3%A9tica
+2026-12-02 00:42:43,480 INFO [149/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_azufre
+2026-12-02 00:42:43,903 INFO [228/280] (salud) https://es.wikipedia.org/wiki/Sistema_sanitario
+2026-12-02 00:42:44,551 WARNING No se pudo procesar https://es.wikipedia.org/wiki/China: HTML demasiado grande
+2026-12-02 00:42:45,155 INFO [229/280] (salud) https://es.wikipedia.org/wiki/Pa%C3%ADses_en_v%C3%ADas_de_desarrollo
+2026-12-02 00:42:46,051 INFO [150/280] (medio_ambiente) https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Mundial_de_la_Salud
+2026-12-02 00:42:46,266 INFO [230/280] (salud) https://es.wikipedia.org/wiki/Letrina_de_hoyo
+2026-12-02 00:42:46,963 INFO [151/280] (medio_ambiente) https://es.wikipedia.org/wiki/Anexo:Agentes_del_Grupo_1_de_IARC_-_Cancer%C3%ADgenos_para_humanos
+2026-12-02 00:42:47,399 INFO [231/280] (salud) https://es.wikipedia.org/wiki/Defecaci%C3%B3n_al_aire_libre
+2026-12-02 00:42:48,025 INFO [152/280] (medio_ambiente) https://es.wikipedia.org/wiki/Contaminante
+2026-12-02 00:42:48,528 INFO [232/280] (salud) https://es.wikipedia.org/wiki/Medio_ambiente_natural
+2026-12-02 00:42:49,098 INFO [153/280] (medio_ambiente) https://es.wikipedia.org/wiki/Aire
+2026-12-02 00:42:49,640 INFO [233/280] (salud) https://es.wikipedia.org/wiki/Desechos
+2026-12-02 00:42:50,365 INFO [154/280] (medio_ambiente) https://es.wikipedia.org/wiki/Materia
+2026-12-02 00:42:50,832 INFO [234/280] (salud) https://es.wikipedia.org/wiki/Hidrocarburos
+2026-12-02 00:42:51,280 INFO [155/280] (medio_ambiente) https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Industrial
+2026-12-02 00:42:51,935 INFO [235/280] (salud) https://es.wikipedia.org/wiki/Plomo
+2026-12-02 00:42:52,266 INFO [156/280] (medio_ambiente) https://es.wikipedia.org/wiki/Combustible
+2026-12-02 00:42:53,121 INFO [236/280] (salud) https://es.wikipedia.org/wiki/Plaguicida
+2026-12-02 00:42:53,127 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Educaci%C3%B3n
+2026-12-02 00:42:53,127 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Educaci%C3%B3n
+2026-12-02 00:42:53,364 INFO [157/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_carbono
+2026-12-02 00:42:54,371 INFO [158/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%93xido_de_azufre
+2026-12-02 00:42:54,466 INFO [237/280] (educacion) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Educaci%C3%B3n
+2026-12-02 00:42:54,470 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit
+2026-12-02 00:42:54,470 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=history
+2026-12-02 00:42:55,434 INFO [159/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%93xidos_de_nitr%C3%B3geno
+2026-12-02 00:42:55,617 INFO [238/280] (educacion) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Educaci%C3%B3n
+2026-12-02 00:42:56,514 INFO [160/280] (medio_ambiente) https://es.wikipedia.org/wiki/Lluvia_%C3%A1cida
+2026-12-02 00:42:56,922 INFO [239/280] (educacion) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Educaci%C3%B3n
+2026-12-02 00:42:56,924 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&oldid=176008949
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=info
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Educaci%C3%B3n&id=176008949&wpFormIdentifier=titleform
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FEducaci%25C3%25B3n
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&useparsoid=0
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Educaci%C3%B3n
+2026-12-02 00:42:56,925 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Educaci%C3%B3n&action=show-download-screen
+2026-12-02 00:42:57,867 INFO [161/280] (medio_ambiente) https://es.wikipedia.org/wiki/Calentamiento_global
+2026-12-02 00:42:58,644 INFO [162/280] (medio_ambiente) https://es.wikipedia.org/wiki/Industria
+2026-12-02 00:42:59,396 INFO [240/280] (educacion) https://es.wikipedia.org/wiki/Portal:Educaci%C3%B3n
+2026-12-02 00:42:59,684 INFO [163/280] (medio_ambiente) https://es.wikipedia.org/wiki/Motor_de_combusti%C3%B3n_interna
+2026-12-02 00:43:00,524 INFO [241/280] (educacion) https://es.wikipedia.org/wiki/Educ.ar
+2026-12-02 00:43:00,757 INFO [164/280] (medio_ambiente) https://es.wikipedia.org/wiki/Veh%C3%ADculo
+2026-12-02 00:43:01,699 INFO [242/280] (educacion) https://es.wikipedia.org/wiki/Civismo
+2026-12-02 00:43:01,816 INFO [165/280] (medio_ambiente) https://es.wikipedia.org/wiki/Mon%C3%B3xido_de_carbono
+2026-12-02 00:43:02,807 INFO [243/280] (educacion) https://es.wikipedia.org/wiki/Profesor
+2026-12-02 00:43:02,858 INFO [166/280] (medio_ambiente) https://es.wikipedia.org/wiki/Fotoqu%C3%ADmica
+2026-12-02 00:43:03,927 INFO [244/280] (educacion) https://es.wikipedia.org/wiki/Alumno
+2026-12-02 00:43:03,933 INFO [167/280] (medio_ambiente) https://es.wikipedia.org/wiki/Ozono
+2026-12-02 00:43:04,992 INFO [168/280] (medio_ambiente) https://es.wikipedia.org/wiki/Esmog
+2026-12-02 00:43:05,113 INFO [245/280] (educacion) https://es.wikipedia.org/wiki/Aula
+2026-12-02 00:43:06,064 INFO [169/280] (medio_ambiente) https://es.wikipedia.org/wiki/Hidrocarburo
+2026-12-02 00:43:06,509 INFO [246/280] (educacion) https://es.wikipedia.org/wiki/Francia
+2026-12-02 00:43:07,102 INFO [170/280] (medio_ambiente) https://es.wikipedia.org/wiki/Material_particulado
+2026-12-02 00:43:07,494 INFO [247/280] (educacion) https://es.wikipedia.org/wiki/NASA
+2026-12-02 00:43:08,152 INFO [171/280] (medio_ambiente) https://es.wikipedia.org/wiki/Micr%C3%B3metro_(unidad_de_longitud)
+2026-12-02 00:43:08,611 INFO [248/280] (educacion) https://es.wikipedia.org/wiki/Habilidad
+2026-12-02 00:43:09,265 INFO [172/280] (medio_ambiente) https://es.wikipedia.org/wiki/Atm%C3%B3sfera
+2026-12-02 00:43:09,689 INFO [249/280] (educacion) https://es.wikipedia.org/wiki/Conocimiento
+2026-12-02 00:43:10,297 INFO [173/280] (medio_ambiente) https://es.wikipedia.org/wiki/Atm%C3%B3sfera_terrestre
+2026-12-02 00:43:10,710 INFO [250/280] (educacion) https://es.wikipedia.org/wiki/Valor_(axiolog%C3%ADa)
+2026-12-02 00:43:11,340 INFO [174/280] (medio_ambiente) https://es.wikipedia.org/wiki/Part%C3%ADculas_en_suspensi%C3%B3n
+2026-12-02 00:43:11,870 INFO [251/280] (educacion) https://es.wikipedia.org/wiki/Creencia
+2026-12-02 00:43:12,414 INFO [175/280] (medio_ambiente) https://es.wikipedia.org/wiki/Receptor_celular
+2026-12-02 00:43:12,981 INFO [252/280] (educacion) https://es.wikipedia.org/wiki/H%C3%A1bito_(ciencias_de_la_salud)
+2026-12-02 00:43:13,465 INFO [176/280] (medio_ambiente) https://es.wikipedia.org/wiki/Epitelio
+2026-12-02 00:43:14,257 INFO [253/280] (educacion) https://es.wikipedia.org/wiki/Autoaprendizaje
+2026-12-02 00:43:14,528 INFO [177/280] (medio_ambiente) https://es.wikipedia.org/wiki/Di%C3%B3xido_de_nitr%C3%B3geno
+2026-12-02 00:43:15,430 INFO [254/280] (educacion) https://es.wikipedia.org/wiki/Derecho_a_la_educaci%C3%B3n
+2026-12-02 00:43:15,552 INFO [178/280] (medio_ambiente) https://es.wikipedia.org/wiki/PM2.5
+2026-12-02 00:43:16,549 INFO [255/280] (educacion) https://es.wikipedia.org/wiki/Pacto_Internacional_de_Derechos_Econ%C3%B3micos,_Sociales_y_Culturales
+2026-12-02 00:43:16,614 INFO [179/280] (medio_ambiente) https://es.wikipedia.org/wiki/Factor_de_riesgo
+2026-12-02 00:43:17,663 INFO [256/280] (educacion) https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_las_Naciones_Unidas
+2026-12-02 00:43:17,679 INFO [180/280] (medio_ambiente) https://es.wikipedia.org/wiki/Enfermedades_card%C3%ADacas
+2026-12-02 00:43:18,719 INFO [257/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_obligatoria
+2026-12-02 00:43:18,835 INFO [181/280] (medio_ambiente) https://es.wikipedia.org/wiki/EPOC
+2026-12-02 00:43:19,851 INFO [182/280] (medio_ambiente) https://es.wikipedia.org/wiki/Accidentes_cerebrovasculares
+2026-12-02 00:43:19,948 INFO [258/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_en_el_hogar
+2026-12-02 00:43:20,982 INFO [259/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_en_l%C3%ADnea
+2026-12-02 00:43:20,984 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=1
+2026-12-02 00:43:20,984 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=1
+2026-12-02 00:43:21,023 INFO [183/280] (medio_ambiente) https://es.wikipedia.org/wiki/C%C3%A1ncer_de_pulm%C3%B3n
+2026-12-02 00:43:21,915 INFO [184/280] (medio_ambiente) https://es.wikipedia.org/wiki/Blacksmith_institute
+2026-12-02 00:43:21,916 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Contaminaci%C3%B3n_atmosf%C3%A9rica&action=edit&section=1
+2026-12-02 00:43:22,108 INFO [260/280] (educacion) https://es.wikipedia.org/wiki/Escandinavia
+2026-12-02 00:43:22,981 INFO [185/280] (medio_ambiente) https://es.wikipedia.org/wiki/Vegetaci%C3%B3n
+2026-12-02 00:43:23,194 INFO [261/280] (educacion) https://es.wikipedia.org/wiki/Etimolog%C3%ADa
+2026-12-02 00:43:24,069 INFO [186/280] (medio_ambiente) https://es.wikipedia.org/wiki/Pulmones
+2026-12-02 00:43:24,276 INFO [262/280] (educacion) https://es.wikipedia.org/wiki/Homonimia
+2026-12-02 00:43:25,088 INFO [187/280] (medio_ambiente) https://es.wikipedia.org/wiki/Proceso_qu%C3%ADmico
+2026-12-02 00:43:25,428 INFO [263/280] (educacion) https://es.wikipedia.org/wiki/Entendimiento
+2026-12-02 00:43:26,189 INFO [188/280] (medio_ambiente) https://es.wikipedia.org/wiki/%C3%81cido_sulf%C3%BArico
+2026-12-02 00:43:26,625 INFO [264/280] (educacion) https://es.wikipedia.org/wiki/Adoctrinamiento
+2026-12-02 00:43:27,263 INFO [189/280] (medio_ambiente) https://es.wikipedia.org/wiki/Oxidaci%C3%B3n
+2026-12-02 00:43:27,806 INFO [265/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_inductivo
+2026-12-02 00:43:28,434 INFO [190/280] (medio_ambiente) https://es.wikipedia.org/wiki/Ox%C3%ADgeno
+2026-12-02 00:43:28,455 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Salud+p%C3%BAblica
+2026-12-02 00:43:28,455 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Salud+p%C3%BAblica
+2026-12-02 00:43:28,903 INFO [266/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_abductivo
+2026-12-02 00:43:29,324 INFO [191/280] (salud) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Salud_p%C3%BAblica
+2026-12-02 00:43:29,325 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit
+2026-12-02 00:43:29,325 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=history
+2026-12-02 00:43:30,066 INFO [267/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_deductivo
+2026-12-02 00:43:30,535 INFO [192/280] (salud) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Salud_p%C3%BAblica
+2026-12-02 00:43:31,191 INFO [268/280] (educacion) https://es.wikipedia.org/wiki/Conciencia
+2026-12-02 00:43:31,573 WARNING No se pudo procesar https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Salud_p%C3%BAblica: 404 Client Error: Not Found for url: https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Salud_p%C3%BAblica
+2026-12-02 00:43:31,573 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&oldid=175203063
+2026-12-02 00:43:31,573 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=info
+2026-12-02 00:43:31,573 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Salud_p%C3%BAblica&id=175203063&wpFormIdentifier=titleform
+2026-12-02 00:43:31,574 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FSalud_p%25C3%25BAblica
+2026-12-02 00:43:31,574 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&useparsoid=0
+2026-12-02 00:43:31,574 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Salud+p%C3%BAblica
+2026-12-02 00:43:31,574 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Salud_p%C3%BAblica&action=show-download-screen
+2026-12-02 00:43:32,255 INFO [269/280] (educacion) https://es.wikipedia.org/wiki/Raz%C3%B3n
+2026-12-02 00:43:33,089 INFO [193/280] (salud) https://es.wikipedia.org/wiki/Administraciones_p%C3%BAblicas
+2026-12-02 00:43:33,332 INFO [270/280] (educacion) https://es.wikipedia.org/wiki/Inteligencia
+2026-12-02 00:43:34,150 INFO [194/280] (salud) https://es.wikipedia.org/wiki/Sociedad
+2026-12-02 00:43:34,400 INFO [271/280] (educacion) https://es.wikipedia.org/wiki/Pensamiento_cr%C3%ADtico
+2026-12-02 00:43:35,154 INFO [195/280] (salud) https://es.wikipedia.org/wiki/Enfermedad
+2026-12-02 00:43:35,593 INFO [272/280] (educacion) https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n
+2026-12-02 00:43:36,224 INFO [196/280] (salud) https://es.wikipedia.org/wiki/Salud
+2026-12-02 00:43:36,230 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit&section=1
+2026-12-02 00:43:36,739 INFO [273/280] (educacion) https://es.wikipedia.org/wiki/Unesco
+2026-12-02 00:43:37,343 INFO [197/280] (salud) https://es.wikipedia.org/wiki/Antiguo_Egipto
+2026-12-02 00:43:37,817 INFO [274/280] (educacion) https://es.wikipedia.org/wiki/Endoculturaci%C3%B3n
+2026-12-02 00:43:38,348 INFO [198/280] (salud) https://es.wikipedia.org/wiki/Her%C3%B3doto
+2026-12-02 00:43:38,870 INFO [275/280] (educacion) https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad
+2026-12-02 00:43:38,872 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=2
+2026-12-02 00:43:38,872 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=2
+2026-12-02 00:43:39,657 INFO [199/280] (salud) https://es.wikipedia.org/wiki/India
+2026-12-02 00:43:40,020 INFO [276/280] (educacion) https://es.wikipedia.org/wiki/Historia_de_la_educaci%C3%B3n
+2026-12-02 00:43:40,415 INFO [200/280] (salud) https://es.wikipedia.org/wiki/Charaka
+2026-12-02 00:43:41,148 INFO [277/280] (educacion) https://es.wikipedia.org/wiki/Literatura_oral
+2026-12-02 00:43:41,674 INFO [201/280] (salud) https://es.wikipedia.org/wiki/Shusruta?action=edit&redlink=1
+2026-12-02 00:43:42,251 INFO [278/280] (educacion) https://es.wikipedia.org/wiki/Antropolog%C3%ADa
+2026-12-02 00:43:42,259 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=3
+2026-12-02 00:43:42,259 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=3
+2026-12-02 00:43:42,776 INFO [202/280] (salud) https://es.wikipedia.org/wiki/Ayurveda
+2026-12-02 00:43:43,407 INFO [279/280] (educacion) https://es.wikipedia.org/wiki/Nalanda
+2026-12-02 00:43:43,816 INFO [203/280] (salud) https://es.wikipedia.org/wiki/Cirug%C3%ADa
+2026-12-02 00:43:44,693 INFO [280/280] (educacion) https://es.wikipedia.org/wiki/Plat%C3%B3n
+2026-12-02 00:43:44,715 INFO Completado: documentos=280, URLs visitadas=361, por categoria={'computacion': 47, 'tecnologia': 47, 'energia': 47, 'medio_ambiente': 47, 'salud': 47, 'educacion': 45}
+2026-12-02 00:43:44,850 INFO [204/280] (salud) https://es.wikipedia.org/wiki/Alimentaci%C3%B3n
+2026-12-02 00:43:45,919 INFO [205/280] (salud) https://es.wikipedia.org/wiki/Sexualidad
+2026-12-02 00:43:47,020 INFO [206/280] (salud) https://es.wikipedia.org/wiki/Hebreos
+2026-12-02 00:43:48,090 INFO [207/280] (salud) https://es.wikipedia.org/wiki/Lev%C3%ADtico
+2026-12-02 00:43:49,436 INFO [208/280] (salud) https://es.wikipedia.org/wiki/Grecia
+2026-12-02 00:43:50,203 INFO [209/280] (salud) https://es.wikipedia.org/wiki/Ejercicio_f%C3%ADsico
+2026-12-02 00:43:51,245 INFO [210/280] (salud) https://es.wikipedia.org/wiki/Dieta
+2026-12-02 00:43:52,580 INFO [211/280] (salud) https://es.wikipedia.org/wiki/Imperio_romano
+2026-12-02 00:43:53,331 INFO [212/280] (salud) https://es.wikipedia.org/wiki/Ingenier%C3%ADa_sanitaria
+2026-12-02 00:43:54,452 INFO [213/280] (salud) https://es.wikipedia.org/wiki/Mesoam%C3%A9rica
+2026-12-02 00:43:55,497 INFO [214/280] (salud) https://es.wikipedia.org/wiki/Azteca
+2026-12-02 00:43:56,684 INFO [215/280] (salud) https://es.wikipedia.org/wiki/Edad_Media
+2026-12-02 00:43:57,594 INFO [216/280] (salud) https://es.wikipedia.org/wiki/Peste_bub%C3%B3nica
+2026-12-02 00:43:58,655 INFO [217/280] (salud) https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_Venecia
+2026-12-02 00:43:59,692 INFO [218/280] (salud) https://es.wikipedia.org/wiki/Epidemia
+2026-12-02 00:44:00,721 INFO [219/280] (salud) https://es.wikipedia.org/wiki/Acta_de_F%C3%A1bricas
+2026-12-02 00:44:01,825 INFO [220/280] (salud) https://es.wikipedia.org/wiki/Edwin_Chadwick
+2026-12-02 00:44:02,908 INFO [221/280] (salud) https://es.wikipedia.org/wiki/Enfermedad_infecciosa
+2026-12-02 00:44:03,927 INFO [222/280] (salud) https://es.wikipedia.org/wiki/Rudolf_Virchow
+2026-12-02 00:44:04,988 INFO [223/280] (salud) https://es.wikipedia.org/wiki/Microorganismo
+2026-12-02 00:44:04,993 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Salud_p%C3%BAblica&action=edit&section=2
+2026-12-02 00:44:06,257 INFO [224/280] (salud) https://es.wikipedia.org/wiki/Canad%C3%A1
+2026-12-02 00:44:07,083 INFO [225/280] (salud) https://es.wikipedia.org/wiki/Estilo_de_vida
+2026-12-02 00:44:08,135 INFO [226/280] (salud) https://es.wikipedia.org/wiki/Prevenci%C3%B3n_primaria
+2026-12-02 00:44:09,211 INFO [227/280] (salud) https://es.wikipedia.org/wiki/Herencia_gen%C3%A9tica
+2026-12-02 00:44:10,262 INFO [228/280] (salud) https://es.wikipedia.org/wiki/Sistema_sanitario
+2026-12-02 00:44:11,378 INFO [229/280] (salud) https://es.wikipedia.org/wiki/Pa%C3%ADses_en_v%C3%ADas_de_desarrollo
+2026-12-02 00:44:12,413 INFO [230/280] (salud) https://es.wikipedia.org/wiki/Letrina_de_hoyo
+2026-12-02 00:44:13,455 INFO [231/280] (salud) https://es.wikipedia.org/wiki/Defecaci%C3%B3n_al_aire_libre
+2026-12-02 00:44:14,581 INFO [232/280] (salud) https://es.wikipedia.org/wiki/Medio_ambiente_natural
+2026-12-02 00:44:15,598 INFO [233/280] (salud) https://es.wikipedia.org/wiki/Desechos
+2026-12-02 00:44:16,667 INFO [234/280] (salud) https://es.wikipedia.org/wiki/Hidrocarburos
+2026-12-02 00:44:17,800 INFO [235/280] (salud) https://es.wikipedia.org/wiki/Plomo
+2026-12-02 00:44:18,786 INFO [236/280] (salud) https://es.wikipedia.org/wiki/Plaguicida
+2026-12-02 00:44:18,793 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Crear_una_cuenta&returnto=Educaci%C3%B3n
+2026-12-02 00:44:18,793 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Educaci%C3%B3n
+2026-12-02 00:44:19,845 INFO [237/280] (educacion) https://es.wikipedia.org/wiki/Discusi%C3%B3n:Educaci%C3%B3n
+2026-12-02 00:44:19,849 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit
+2026-12-02 00:44:19,849 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=history
+2026-12-02 00:44:20,981 INFO [238/280] (educacion) https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Educaci%C3%B3n
+2026-12-02 00:44:22,059 INFO [239/280] (educacion) https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Educaci%C3%B3n
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&oldid=176008949
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=info
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Citar&page=Educaci%C3%B3n&id=176008949&wpFormIdentifier=titleform
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Acortador_de_URL&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FEducaci%25C3%25B3n
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&useparsoid=0
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:Libro&bookcmd=book_creator&referer=Educaci%C3%B3n
+2026-12-02 00:44:22,061 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Especial:DownloadAsPdf&page=Educaci%C3%B3n&action=show-download-screen
+2026-12-02 00:44:23,128 INFO [240/280] (educacion) https://es.wikipedia.org/wiki/Portal:Educaci%C3%B3n
+2026-12-02 00:44:24,173 INFO [241/280] (educacion) https://es.wikipedia.org/wiki/Educ.ar
+2026-12-02 00:44:25,227 INFO [242/280] (educacion) https://es.wikipedia.org/wiki/Civismo
+2026-12-02 00:44:26,300 INFO [243/280] (educacion) https://es.wikipedia.org/wiki/Profesor
+2026-12-02 00:44:27,333 INFO [244/280] (educacion) https://es.wikipedia.org/wiki/Alumno
+2026-12-02 00:44:28,396 INFO [245/280] (educacion) https://es.wikipedia.org/wiki/Aula
+2026-12-02 00:44:29,816 INFO [246/280] (educacion) https://es.wikipedia.org/wiki/Francia
+2026-12-02 00:44:30,636 INFO [247/280] (educacion) https://es.wikipedia.org/wiki/NASA
+2026-12-02 00:44:31,620 INFO [248/280] (educacion) https://es.wikipedia.org/wiki/Habilidad
+2026-12-02 00:44:32,684 INFO [249/280] (educacion) https://es.wikipedia.org/wiki/Conocimiento
+2026-12-02 00:44:33,680 INFO [250/280] (educacion) https://es.wikipedia.org/wiki/Valor_(axiolog%C3%ADa)
+2026-12-02 00:44:34,813 INFO [251/280] (educacion) https://es.wikipedia.org/wiki/Creencia
+2026-12-02 00:44:35,803 INFO [252/280] (educacion) https://es.wikipedia.org/wiki/H%C3%A1bito_(ciencias_de_la_salud)
+2026-12-02 00:44:36,869 INFO [253/280] (educacion) https://es.wikipedia.org/wiki/Autoaprendizaje
+2026-12-02 00:44:37,954 INFO [254/280] (educacion) https://es.wikipedia.org/wiki/Derecho_a_la_educaci%C3%B3n
+2026-12-02 00:44:39,062 INFO [255/280] (educacion) https://es.wikipedia.org/wiki/Pacto_Internacional_de_Derechos_Econ%C3%B3micos,_Sociales_y_Culturales
+2026-12-02 00:44:40,167 INFO [256/280] (educacion) https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_las_Naciones_Unidas
+2026-12-02 00:44:41,106 INFO [257/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_obligatoria
+2026-12-02 00:44:42,207 INFO [258/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_en_el_hogar
+2026-12-02 00:44:43,229 INFO [259/280] (educacion) https://es.wikipedia.org/wiki/Educaci%C3%B3n_en_l%C3%ADnea
+2026-12-02 00:44:43,231 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=1
+2026-12-02 00:44:43,231 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=1
+2026-12-02 00:44:44,316 INFO [260/280] (educacion) https://es.wikipedia.org/wiki/Escandinavia
+2026-12-02 00:44:45,356 INFO [261/280] (educacion) https://es.wikipedia.org/wiki/Etimolog%C3%ADa
+2026-12-02 00:44:46,398 INFO [262/280] (educacion) https://es.wikipedia.org/wiki/Homonimia
+2026-12-02 00:44:47,463 INFO [263/280] (educacion) https://es.wikipedia.org/wiki/Entendimiento
+2026-12-02 00:44:48,526 INFO [264/280] (educacion) https://es.wikipedia.org/wiki/Adoctrinamiento
+2026-12-02 00:44:49,627 INFO [265/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_inductivo
+2026-12-02 00:44:50,639 INFO [266/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_abductivo
+2026-12-02 00:44:51,785 INFO [267/280] (educacion) https://es.wikipedia.org/wiki/Razonamiento_deductivo
+2026-12-02 00:44:52,807 INFO [268/280] (educacion) https://es.wikipedia.org/wiki/Conciencia
+2026-12-02 00:44:53,823 INFO [269/280] (educacion) https://es.wikipedia.org/wiki/Raz%C3%B3n
+2026-12-02 00:44:54,909 INFO [270/280] (educacion) https://es.wikipedia.org/wiki/Inteligencia
+2026-12-02 00:44:55,975 INFO [271/280] (educacion) https://es.wikipedia.org/wiki/Pensamiento_cr%C3%ADtico
+2026-12-02 00:44:57,021 INFO [272/280] (educacion) https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n
+2026-12-02 00:44:58,141 INFO [273/280] (educacion) https://es.wikipedia.org/wiki/Unesco
+2026-12-02 00:44:59,100 INFO [274/280] (educacion) https://es.wikipedia.org/wiki/Endoculturaci%C3%B3n
+2026-12-02 00:45:00,168 INFO [275/280] (educacion) https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad
+2026-12-02 00:45:00,170 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=2
+2026-12-02 00:45:00,170 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=2
+2026-12-02 00:45:01,233 INFO [276/280] (educacion) https://es.wikipedia.org/wiki/Historia_de_la_educaci%C3%B3n
+2026-12-02 00:45:02,294 INFO [277/280] (educacion) https://es.wikipedia.org/wiki/Literatura_oral
+2026-12-02 00:45:03,401 INFO [278/280] (educacion) https://es.wikipedia.org/wiki/Antropolog%C3%ADa
+2026-12-02 00:45:03,409 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&action=edit&section=3
+2026-12-02 00:45:03,410 INFO Omitida por robots.txt: https://es.wikipedia.org/w/index.php?title=Educaci%C3%B3n&veaction=edit&section=3
+2026-12-02 00:45:04,400 INFO [279/280] (educacion) https://es.wikipedia.org/wiki/Nalanda
+2026-12-02 00:45:05,664 INFO [280/280] (educacion) https://es.wikipedia.org/wiki/Plat%C3%B3n
+2026-12-02 00:45:05,687 INFO Completado: documentos=280, URLs visitadas=361, por categoria={'computacion': 47, 'tecnologia': 47, 'energia': 47, 'medio_ambiente': 47, 'salud': 47, 'educacion': 45}

@@ -1,0 +1,66 @@
+# Sinónimos para el core "proyecto" — SOLO se usan en queryAnalyzer (text_es, schema.xml).
+# IMPORTANTE: el ASCIIFoldingFilter y LowerCaseFilter se aplican ANTES del SynonymGraphFilter
+# en la cadena de consulta, por lo que todo este archivo debe estar en minúsculas y SIN
+# tildes/diacríticos, para que coincida con la forma que llega al filtro de sinónimos.
+# Formato "solr": grupos separados por coma = expansión bidireccional (expand=true en schema.xml).
+# Ampliado a partir de sinonimos.txt del kit docente (automóvil/coche/vehículo) con vocabulario
+# del dominio del corpus didáctico (movilidad, contaminación, RI) + términos generales de la web.
+# Ajustar cuando P1 defina los sitios semilla reales (ver docs/PENDIENTES_P2.md).
+
+automovil, coche, vehiculo
+automoviles, coches, vehiculos
+automovil electrico, coche electrico, vehiculo electrico
+automoviles electricos, coches electricos, vehiculos electricos
+
+energia, energia electrica
+energias, energias electricas
+energia renovable, energia limpia
+energia renovables, energias limpias
+
+contaminacion, contaminacion ambiental
+contaminante, agente contaminante
+contaminantes, agentes contaminantes
+emision, emision contaminante
+emisiones, emisiones contaminantes
+calidad del aire, calidad atmosferica
+
+busqueda, consulta
+busquedas, consultas
+recuperacion de informacion, ri
+buscador, motor de busqueda
+indexar, indexacion
+relevancia, pertinencia
+ranking, clasificacion de resultados
+
+texto, documento
+textos, documentos
+evaluacion, medicion
+metrica, metricas
+
+inteligencia artificial, ia
+aprendizaje automatico, machine learning
+algoritmo, metodo
+
+internet, web, red
+pagina web, sitio web
+usuario, visitante
+dato, informacion
+datos, informaciones
+
+ciudad, urbe
+transporte publico, transporte colectivo
+movilidad urbana, movilidad en la ciudad
+salud, bienestar
+enfermedad, padecimiento
+reciclaje, reciclado
+sostenible, sustentable
+tecnologia, tecnologico
+computadora, ordenador, pc
+celular, telefono movil, smartphone
+
+# Grupos añadidos para el corpus real del crawler (Wikipedia en español, ver
+# crawler/seeds.txt): computacion, tecnologia, energia, medio_ambiente, salud, educacion.
+# No se reutiliza ningún término ya presente en los grupos anteriores (evita mapeos
+# contradictorios en el mismo SynonymGraphFilter).
+educacion, ensenanza
+contaminacion atmosferica, polucion del aire

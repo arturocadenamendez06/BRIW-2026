@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Esquema del core "proyecto" (BRIW 2026).
+  Autoría y mantenimiento: Parte 2 (preprocesamiento + sinonimia). Ver docs/CAMBIOS_ESQUEMA.md.
+  Se usa ClassicIndexSchemaFactory (no ManagedIndexSchemaFactory) a propósito: con esta factory
+  la API /schema queda en solo-lectura y Solr nunca reescribe este archivo en caliente. Todo
+  cambio de esquema debe hacerse aquí, versionarse en git y aplicarse con reset_y_cargar.
+-->
+<schema name="proyecto" version="1.6">
+
+  <uniqueKey>id</uniqueKey>
+
+  <!-- ===================== fieldTypes ===================== -->
+
+  <fieldType name="string" class="solr.StrField" sortMissingLast="true" docValues="true"/>
+  <fieldType name="boolean" class="solr.BoolField" sortMissingLast="true"/>
+  <fieldType name="pint" class="solr.IntPointField" docValues="true"/>
+  <fieldType name="plong" class="solr.LongPointField" docValues="true"/>
+  <fieldType name="pfloat" class="solr.FloatPointField" docValues="true"/>
+  <fieldType name="pdate" class="solr.DatePointField" docValues="true"/>
+
+  <!--
+    text_es: tipo principal de análisis en español (R2 + R9).
+
+    Orden de análisis acordado:
+      INDEX: Standard -> LowerCase -> ASCIIFolding(preserveOriginal=false) -> Stop -> SnowballPorter(es)
+      QUERY: Standard -> LowerCase -> ASCIIFolding(preserveOriginal=false) -> SynonymGraph -> Stop -> SnowballPorter(es)
+
+    Decisiones (detalle y comparativas en docs/P2_resultados.md):
+    - preserveOriginal=false: con preserveOriginal=true el folding deja también el token original
+      acentuado, lo que duplica postings y rompe la igualdad de términos que exige el contrato
+      ("Árbol" debe producir EXACTAMENTE "arbol", no {"arbol","Árbol"}). Para un corpus en español
+      sin necesidad de distinguir variantes acentuadas, preserveOriginal=false es más limpio y barato.
+    - ASCIIFolding ANTES de Stop: por eso stopwords_es.txt está en minúsculas y SIN tildes.
+    - SynonymGraphFilter SOLO en queryAnalyzer (no reindexa al tocar synonyms_es.txt).
+    - Sinónimos ANTES de Stop y de Stemmer en consulta: así "coche"/"automóvil" se expanden primero
+      y cada término resultante pasa por el MISMO stop+stemmer que el índice, garantizando que los
+      términos finales coincidan con los indexados.
+    - Stemmer elegido: SnowballPorterFilterFactory(language="Spanish"). Se comparó contra
+      SpanishLightStemFilterFactory: el stemmer ligero NO conflactaba conjugaciones verbales
+      ("corriendo"->"corriend", "correr"->"correr", "corre"->"corr": tres raíces distintas),
+      mientras que Snowball sí las converge a una raíz común, que es justo lo que exige R2 (ver
+      pares de ejemplo y salidas reales de ambos stemmers en docs/P2_resultados.md).
+  -->
+  <fieldType name="text_es" class="solr.TextField" positionIncrementGap="100">
+    <analyzer type="index">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+      <filter class="solr.StopFilterFactory" words="stopwords_es.txt" ignoreCase="true"/>
+      <filter class="solr.SnowballPorterFilterFactory" language="Spanish"/>
+    </analyzer>
+    <analyzer type="query">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+      <filter class="solr.SynonymGraphFilterFactory" synonyms="synonyms_es.txt" ignoreCase="true" expand="true" format="solr"/>
+      <filter class="solr.StopFilterFactory" words="stopwords_es.txt" ignoreCase="true"/>
+      <filter class="solr.SnowballPorterFilterFactory" language="Spanish"/>
+    </analyzer>
+  </fieldType>
+
+  <!--
+    text_sugerencia: analizador para el SuggestComponent (campo "sugerencia", lo consume P4).
+    SIN EdgeNGramFilter: el prefijo lo resuelve el propio Lookup del suggester
+    (FuzzyLookupFactory) sobre el autómata construido a partir del token stream. Usar un
+    filtro de n-gramas aquí (como se hizo antes) hace que esa conversión a autómata
+    explote combinatoriamente al construir el diccionario sobre un vocabulario real
+    (un solo build llegó a escribir >8 GB en /tmp y nunca terminaba) porque el n-grama
+    genera múltiples tokens solapados en cada posición del stream.
+  -->
+  <fieldType name="text_sugerencia" class="solr.TextField" positionIncrementGap="100">
+    <analyzer type="index">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+    </analyzer>
+    <analyzer type="query">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+    </analyzer>
+  </fieldType>
+
+  <!--
+    text_spell: para corrección ortográfica (la consume P1 vía /spell sobre "texto_spell").
+    SIN stopwords, SIN stemmer, SIN sinónimos: el diccionario de sugerencias debe ofrecer
+    palabras reales tal como las escribiría una persona, no raíces de stemmer.
+  -->
+  <fieldType name="text_spell" class="solr.TextField" positionIncrementGap="100">
+    <analyzer type="index">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+    </analyzer>
+    <analyzer type="query">
+      <tokenizer class="solr.StandardTokenizerFactory"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+      <filter class="solr.ASCIIFoldingFilterFactory" preserveOriginal="false"/>
+    </analyzer>
+  </fieldType>
+
+  <!-- ===================== fields ===================== -->
+
+  <field name="id" type="string" indexed="true" stored="true" required="true" multiValued="false"/>
+  <field name="url" type="string" indexed="true" stored="true" multiValued="false"/>
+
+  <field name="titulo" type="text_es" indexed="true" stored="true" multiValued="false"
+         termVectors="true" termPositions="true" termOffsets="true"/>
+  <field name="contenido" type="text_es" indexed="true" stored="true" multiValued="false"
+         termVectors="true" termPositions="true" termOffsets="true"/>
+
+  <field name="categoria" type="string" indexed="true" stored="true" docValues="true" multiValued="false"/>
+  <field name="dominio" type="string" indexed="true" stored="true" docValues="true" multiValued="false"/>
+
+  <field name="profundidad" type="pint" indexed="true" stored="true" docValues="true" multiValued="false"/>
+  <field name="pagerank" type="pfloat" indexed="true" stored="true" docValues="true" multiValued="false"/>
+  <field name="fecha" type="pdate" indexed="true" stored="true" docValues="true" multiValued="false"/>
+
+  <!-- stored=true: requerido por SuggestComponent/DocumentDictionaryFactory (lee el valor
+       almacenado del documento para construir el diccionario de sugerencias, R5). -->
+  <field name="sugerencia" type="text_sugerencia" indexed="true" stored="true" multiValued="true"/>
+  <field name="texto_spell" type="text_spell" indexed="true" stored="false" multiValued="true"/>
+  <field name="_texto_" type="text_es" indexed="true" stored="false" multiValued="true"/>
+
+  <field name="_version_" type="plong" indexed="false" stored="false" docValues="true"/>
+
+  <dynamicField name="*_s" type="string" indexed="true" stored="true"/>
+  <dynamicField name="*_i" type="pint" indexed="true" stored="true"/>
+
+  <!-- ===================== copyField ===================== -->
+
+  <copyField source="titulo" dest="_texto_"/>
+  <copyField source="contenido" dest="_texto_"/>
+
+  <copyField source="titulo" dest="texto_spell"/>
+  <copyField source="contenido" dest="texto_spell"/>
+
+  <copyField source="titulo" dest="sugerencia"/>
+
+</schema>

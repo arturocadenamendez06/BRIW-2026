@@ -1,0 +1,10 @@
+# Semillas del crawler (BRIW 2026). Formato: URL<TAB>categoria
+# La categoría se propaga a todas las páginas descubiertas a partir de cada semilla (BFS),
+# para que la faceta "categoria" (R7) tenga valores útiles sobre el corpus real.
+# Retrocompatible: una línea sin tab usa la categoría derivada de la ruta de la URL.
+https://es.wikipedia.org/wiki/Recuperaci%C3%B3n_de_informaci%C3%B3n	computacion
+https://es.wikipedia.org/wiki/Inteligencia_artificial	tecnologia
+https://es.wikipedia.org/wiki/Energ%C3%ADa_renovable	energia
+https://es.wikipedia.org/wiki/Contaminaci%C3%B3n_atmosf%C3%A9rica	medio_ambiente
+https://es.wikipedia.org/wiki/Salud_p%C3%BAblica	salud
+https://es.wikipedia.org/wiki/Educaci%C3%B3n	educacion
